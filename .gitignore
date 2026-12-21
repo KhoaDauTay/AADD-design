@@ -1,0 +1,39 @@
+# Bí mật
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# Rác hệ điều hành
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# File cài đặt một lần
+GIAI-NEN-claude-folder.zip
+day-len-github.sh
+_cho-xoa/
+
+# Nội dung dự án và việc đang làm ở lại trên máy; repo chỉ giữ bộ khung (bỏ dòng nào nếu muốn chia sẻ)
+/.ai/work/*
+!/.ai/work/_template/
+/.ai/intake/*
+!/.ai/intake/README.md
+/.ai/archive/*
+!/.ai/archive/README.md
+/.ai/log/
+/.ai/knowledge/*
+!/.ai/knowledge/README.md
+!/.ai/knowledge/index.md
+!/.ai/knowledge/_templates/
+!/.ai/knowledge/_catalog/
+/.ai/knowledge/_catalog/*
+!/.ai/knowledge/_catalog/conflicts.md
+/projects/*
+!/projects/README.md
+!/projects/_mau/
+/source_input/research/*
+!/source_input/research/README.md
+/source_output/*
+!/source_output/README.md
