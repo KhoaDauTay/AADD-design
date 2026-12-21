@@ -24,5 +24,5 @@ Gói dự án (`projects/<tên>/quy-dinh.md`) chỉ được siết chặt hơn,
 | Tra cứu web với từ khoá chung (không tên dự án, không dữ liệu) | TỰ LÀM |
 | Cài, tải hoặc chép skill bên ngoài vào workspace | CẤM — Owner đọc và tự thêm |
 | Dùng skill trong `source_input/skill-library/` khi bước cần | TỰ LÀM |
-| Sửa bất cứ gì trong `.claude/` | HỎI TRƯỚC — của Owner |
+| Sửa `.agents/`, `.claude/`, `.gemini/`, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` | HỎI TRƯỚC — của Owner |
 | Đi ngược quyết định đã chốt, spec, design system | HỎI TRƯỚC (luôn luôn) |

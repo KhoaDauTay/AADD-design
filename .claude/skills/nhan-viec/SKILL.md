@@ -23,14 +23,14 @@ Vào: một mã việc, hoặc brief dán vào chat. Ra: `.ai/work/<VIỆC>/task
 4. Điền `task.md` mục `Tiêu chí nghiệm thu`: mỗi tiêu chí là một câu kiểm được bằng cách nhìn thiết kế hoặc thử prototype, đánh số
    `AC1`, `AC2`… Ví dụ tốt: "Người dùng thấy lý do khi thiết bị không đồng bộ được, và có nút thử lại". Ví dụ xấu: "Giao diện đẹp,
    dễ dùng".
-5. Tìm nguồn theo thứ tự của `.claude/rules/01-nguon-su-that.md`, rồi xem sản phẩm đang chạy làm gì hôm nay (ảnh chụp có ngày, hoặc
+5. Tìm nguồn theo thứ tự của `.agents/rules/01-nguon-su-that.md`, rồi xem sản phẩm đang chạy làm gì hôm nay (ảnh chụp có ngày, hoặc
    file Figma đã phát hành). Điền cột `Đối chiếu`:
    - `khớp`: có nguồn nói đúng như vậy. Dẫn nguồn mở được.
    - `lệch`: hai nguồn nói khác nhau. Dẫn cả hai.
    - `chưa có nguồn`: không tìm thấy. Nói đúng như thế, đừng đoán.
 6. `lệch` và `chưa có nguồn` → thành câu hỏi trong mục `Câu hỏi mở`, hỏi Owner một lượt, mỗi câu kèm đề xuất. Khi Owner trả lời: nguồn
    ghi `Owner, <ngày>`, cột `Đối chiếu` đổi thành `khớp`, đánh dấu `[x]`.
-7. Đặt `Loại` (`đầy đủ` / `nhỏ` / `lỗi` / `nghiên cứu`) theo `.claude/rules/02-quy-trinh.md`. Hỏi Owner file Figma làm việc nếu gói dự
+7. Đặt `Loại` (`đầy đủ` / `nhỏ` / `lỗi` / `nghiên cứu`) theo `.agents/rules/02-quy-trinh.md`. Hỏi Owner file Figma làm việc nếu gói dự
    án chưa ghi, điền `File Figma`.
 8. Tracker có cập nhật mới hơn bản đã lấy → lấy lại trước khi làm tiếp.
 

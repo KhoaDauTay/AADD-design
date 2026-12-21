@@ -27,8 +27,8 @@ chuyện, và agent ghi lại ngoại lệ đó vào `decisions.md` của việc
 
 ## Quy ước làm việc
 - Một việc = thư mục `.ai/work/<VIỆC>/` + một trang `AI · <VIỆC>` trong file Figma làm việc. Thứ tự bước và cổng kiểm:
-  `.claude/rules/02-quy-trinh.md`.
-- Agent chỉ ghi vào `.ai/`, `source_output/`, `source_input/research/` (ghi chép đã ẩn danh) và trang/file Figma của việc. File trong `.claude/` thuộc về Owner: đề xuất, không sửa.
+  `.agents/rules/02-quy-trinh.md`.
+- Agent chỉ ghi vào `.ai/`, `source_output/`, `source_input/research/` (ghi chép đã ẩn danh) và trang/file Figma của việc. Các file cấu hình agent (`.agents/`, `.claude/`, `.gemini/`, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`) thuộc về Owner: đề xuất, không sửa. Bản gốc của luật và skill nằm ở `.agents/`; `.claude/` chỉ là bản chép tự động cho Claude.
 - Sản phẩm giao (`source_output/<VIỆC>/`) **không chứa ngữ cảnh AI**: không đường dẫn workspace, không ghi chú của agent.
 - `source_input/` chỉ để đọc. Ngoại lệ duy nhất: agent được lưu **bản ghi chép nghiên cứu đã ẩn danh** vào
   `source_input/research/<VIỆC>/` (cách làm trong skill `nghien-cuu-ux`); không sửa ghi chép đã có ở đó.

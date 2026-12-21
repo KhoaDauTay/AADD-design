@@ -1,24 +1,26 @@
 # Workspace thiết kế (AADD-Design)
 
-Một **workspace cho agent** dùng với Claude, dành cho designer: luật, skill, mẫu và quy ước thư mục giúp agent làm việc như một
+Một **workspace cho agent** dành cho designer, dùng chung cho Claude, Gemini, Codex, Cursor: luật, skill, mẫu và quy ước thư mục giúp agent làm việc như một
 designer cẩn thận — kiểm nguồn, lập phương án trước khi vẽ, dùng đúng design system, để lại bằng chứng, và dừng ở những chỗ bạn phải
 quyết. Workspace không chứa dự án hay dữ liệu nào; bạn tự thêm dự án vào.
 
-Không cần git, không cần Claude Code, không cần cài Python. Chỉ cần Claude desktop app và connector Figma.
+Designer không cần git, terminal hay Python. Chỉ cần một công cụ AI mở được thư mục (dễ nhất là Claude desktop app) và connector Figma.
+Dùng với agent khác, chọn công cụ nào, nối Figma ra sao: `docs/dung-voi-nhieu-agent.md`.
 
 ---
 
 ## 1. Bắt đầu nhanh
 
-1. **Cần có:** Claude desktop app; connector **Figma** đã kết nối (Settings → Connectors) **và plugin Figma** để có bộ skill chính thức
+1. **Cần có (cách dễ nhất, với Claude desktop app):** connector **Figma** đã kết nối (Settings → Connectors) **và plugin Figma** để có bộ skill chính thức
    `figma-*` (chỉ thêm connector thì không có skill). Nên có thêm connector của tracker (Jira, Linear) và kho tài liệu (Confluence,
-   Notion, Google Drive) nếu team dùng. Muốn phác nhanh hay làm prototype: dùng Claude Design (tab Design trong Claude).
+   Notion, Google Drive) nếu team dùng. Muốn phác nhanh hay làm prototype: dùng Claude Design (tab Design trong Claude). Dùng Gemini, Codex hay Cursor:
+   làm theo mục 3 và 4 của `docs/dung-voi-nhieu-agent.md`.
 2. **Chép thư mục** này về máy, đặt ở chỗ cố định (ví dụ `Documents\AADD-Design`).
 3. **Điền:**
-   - `.claude/rules/03-persona.md` → bạn là ai, cách bạn muốn agent trả lời.
+   - `.agents/rules/03-persona.md` → bạn là ai, cách bạn muốn agent trả lời.
    - `projects/<tên dự án>/` → chép `projects/_mau/`, điền các file Figma, nguồn sự thật, quy định riêng.
-4. **Mở Claude desktop app**, tạo cuộc trò chuyện mới, bấm **+ → Add folder** và chọn thư mục này. Agent sẽ tự đọc luật và skill
-   trong thư mục.
+4. **Mở Claude desktop app**, tạo cuộc trò chuyện mới, bấm **+ → Add folder** và chọn thư mục này (công cụ khác: mở thư mục này
+   như một project). Agent sẽ tự đọc luật và skill trong thư mục.
 5. **Thử:** gõ "nhận việc <mã ticket>" hoặc dán một brief rồi nói "nhận việc này". Xem các việc đang làm: "bảng việc".
 6. **Quyền Figma (nên làm):** tài khoản Figma dùng với connector chỉ nên có quyền **xem** thư viện design system và quyền **sửa** ở
    file làm việc. Đây là bức tường thật chặn việc agent sửa nhầm thư viện; luật trong workspace chỉ là chữ.
@@ -34,7 +36,7 @@ Không cần git, không cần Claude Code, không cần cài Python. Chỉ cầ
 
 #### Workspace và dự án
 Workspace là bộ công cụ *của bạn*, dùng chung cho mọi dự án. Dự án là một phần bên trong (`projects/<tên>/`) với file Figma, nguồn và
-quy định riêng. Phần lõi (`.claude/`) không phụ thuộc dự án nào.
+quy định riêng. Phần lõi (`.agents/`) không phụ thuộc dự án nào.
 
 #### Owner
 Chính bạn — designer dùng workspace. Owner duyệt phương án, chốt thiết kế, quyết phạm vi, cho phép gửi ra ngoài. Nếu dự án cần PO hay
@@ -50,7 +52,7 @@ trang chính thức. Agent không bao giờ sửa thư viện design system hay 
 
 #### Các bước
 1 nhận việc → 2 nạp kiến thức → 3 phương án (bạn duyệt) → 4 vẽ trong Figma → 5 review độc lập (tối đa 3 vòng) → 6 trình và chốt
-(bạn chốt) → 7 bàn giao cho dev → 8 kiểm bản dựng (tuỳ chọn) → 9 đóng. Chi tiết: `.claude/rules/02-quy-trinh.md`.
+(bạn chốt) → 7 bàn giao cho dev → 8 kiểm bản dựng (tuỳ chọn) → 9 đóng. Chi tiết: `.agents/rules/02-quy-trinh.md`.
 
 #### Loại việc (`Loại`)
 `đầy đủ` (flow hoặc tính năng mới, mọi bước) · `nhỏ` (sửa một màn, chỉ dùng thứ có sẵn; bạn gật trong chat là đủ) · `lỗi` (thiết kế
@@ -97,7 +99,7 @@ Ghi chép nghiên cứu được ẩn danh (`P1`, `P2`…) trước khi lưu và
 Mỗi insight dẫn về ghi chép gốc và ghi số người; agent không bao giờ bịa câu trích.
 
 #### Mức tự chủ
-TỰ LÀM · LÀM RỒI BÁO · HỎI TRƯỚC · CẤM cho từng loại hành động: `.claude/governance/muc-tu-chu.md`.
+TỰ LÀM · LÀM RỒI BÁO · HỎI TRƯỚC · CẤM cho từng loại hành động: `.agents/rules/04-muc-tu-chu.md`.
 
 #### Sổ quyết định
 `decisions.md`: ngày, vai, vấn đề, chọn gì, căn cứ, trạng thái `TẠM` (agent chọn) / `CHỐT` (bạn quyết) / `ĐẢO` (bạn đổi).
@@ -139,12 +141,14 @@ Agent đọc các trường này theo đúng chữ, đừng đổi tên.
 ## 4. Cấu trúc
 
 ```
-.claude/        luật, skill, mức tự chủ                       (của Owner, agent không tự sửa)
+.agents/        BẢN GỐC: rules/ (6 file luật) và skills/ (14 skill) (của Owner, agent không tự sửa)
+.claude/        bản chép của .agents/ cho Claude, sinh bằng `bash dong-bo-agent.sh` — không sửa tay
+AGENTS.md, CLAUDE.md, GEMINI.md   cửa vào cho từng loại agent, cùng trỏ về .agents/
 .ai/            work/<VIỆC>/, intake/, knowledge/, memory/, archive/   (agent ghi)
 projects/       mỗi dự án một gói (_mau/ để chép)
 source_input/   research/ (ghi chép ẩn danh), references/ (thẻ nguồn), assets/, skill-library/
 source_output/  sản phẩm giao theo việc
-docs/           phuong-phap.md, bo-skill-cho-designer.md
+docs/           phuong-phap.md, bo-skill-cho-designer.md, dung-voi-nhieu-agent.md
 ```
 
 ## 5. Skill
@@ -173,5 +177,6 @@ Gọi bằng lời ("nhận việc ABC-12") hoặc bằng tên skill.
 - **Không có máy chặn.** Mọi luật là chữ; agent có thể bỏ qua khi gấp. Bức tường thật là quyền Figma (bước 6 phần Bắt đầu nhanh).
 - Cổng chỉ thấy các dòng trong file có mặt, không biết bạn có thật sự đồng ý; cuộc trò chuyện với bạn mới là lời duyệt thật.
 - Connector Figma có thể chậm hoặc hết thời gian với trang lớn; chia nhỏ theo khung. Ghi mẹo vào `.ai/memory/MEMORY.md`.
-- Luật trong thư mục chỉ có hiệu lực khi thư mục được thêm vào cuộc trò chuyện. Không thêm thư mục thì agent không biết các luật này.
-- Không có git: muốn giữ lịch sử thay đổi, đặt thư mục trong OneDrive hoặc Google Drive để có phiên bản cũ.
+- Luật trong thư mục chỉ có hiệu lực khi agent mở đúng thư mục này. App chat không mở được thư mục thì không theo được quy trình.
+- Sửa luật hay skill: sửa trong `.agents/` rồi chạy `bash dong-bo-agent.sh` (người bảo trì làm); sửa thẳng `.claude/` sẽ bị ghi đè.
+- Lịch sử thay đổi do người bảo trì giữ bằng git; designer có thể đặt bản sao trong OneDrive hoặc Google Drive để có phiên bản cũ.

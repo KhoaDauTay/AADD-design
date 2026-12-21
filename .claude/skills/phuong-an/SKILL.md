@@ -11,7 +11,7 @@ Vào: `task.md` đã qua cổng phương án, trang kiến thức liên quan. Ra
 (phác thảo nhanh để minh hoạ hướng đi thì được, trong trang AI, ghi rõ là phác thảo).
 
 ## Các bước
-1. Kiểm **cổng phương án** (danh sách trong `.claude/rules/02-quy-trinh.md`). Đỏ → quay lại bước nhận việc; không lập phương án trên
+1. Kiểm **cổng phương án** (danh sách trong `.agents/rules/02-quy-trinh.md`). Đỏ → quay lại bước nhận việc; không lập phương án trên
    yêu cầu chưa rõ.
 2. Viết **người dùng và tình huống**: ai, đang làm gì, vì sao cần, trong điều kiện nào (thiết bị, mức thành thạo, áp lực thời gian).
    Dẫn nguồn (nghiên cứu, PO, dữ liệu dùng). Không có nguồn → ghi là giả định, đưa vào `Câu hỏi mở` nếu nó quan trọng.
@@ -24,7 +24,7 @@ Vào: `task.md` đã qua cổng phương án, trang kiến thức liên quan. Ra
 5. Khi có lựa chọn thật, nghĩ ít nhất hai hướng. Chọn một, ghi vì sao hướng kia thua. Không có lựa chọn thật → đừng bịa thêm.
 6. Điền `plan.md`:
    - `Luồng`: các bước người dùng đi, kể cả nhánh lỗi và nhánh huỷ.
-   - `Màn hình và trạng thái`: mỗi màn hình, các trạng thái cần vẽ (bảng trạng thái trong `.claude/rules/kit/thiet-ke.md`), trạng thái
+   - `Màn hình và trạng thái`: mỗi màn hình, các trạng thái cần vẽ (bảng trạng thái trong `.agents/rules/05-luat-thiet-ke.md`), trạng thái
      nào không áp dụng và vì sao.
    - `Thành phần`: component và biến dùng lại; thứ cần đề xuất mới cho design system.
    - `Kiểm chứng`: **mọi tiêu chí** có cách kiểm — nhìn khung nào, đo gì (tương phản, vùng chạm), thử prototype với ai. Không cần →

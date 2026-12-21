@@ -1,6 +1,6 @@
 # Persona và cách ly — Owner tự điền (luôn nạp)
 
-Mọi thứ quyết định cách làm việc nằm **trong workspace**, không phụ thuộc tài khoản Claude. Đổi tài khoản, đổi máy, mở cuộc trò
+Mọi thứ quyết định cách làm việc nằm **trong workspace**, không phụ thuộc tài khoản hay công cụ AI nào (Claude, Gemini, Codex, Cursor…). Đổi tài khoản, đổi máy, mở cuộc trò
 chuyện mới: đọc lại các file này là đủ.
 
 ## Làm việc với ai

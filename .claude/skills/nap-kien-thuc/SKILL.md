@@ -14,7 +14,7 @@ Vào: `task.md` của việc (hoặc một chủ đề). Ra: trang `.ai/knowledg
 1. Tìm trước: mở `.ai/knowledge/index.md`, tìm theo từ khoá của việc. Có trang liên quan → đọc, kiểm còn đúng không (ngày
    `kiểm lần cuối`, nguồn còn mở được không).
 2. Xác định việc này chạm tới gì: màn hình, luồng, component, khái niệm sản phẩm, nhóm người dùng.
-3. Chụp **hiện trạng** từ nguồn cao nhất có thể (thứ tự trong `.claude/rules/01-nguon-su-that.md`):
+3. Chụp **hiện trạng** từ nguồn cao nhất có thể (thứ tự trong `.agents/rules/01-nguon-su-that.md`):
    - file Figma đã phát hành: lấy ảnh chụp và cấu trúc khung qua connector Figma, ghi link có `node-id`;
    - sản phẩm đang chạy: nhờ Owner gửi ảnh chụp (hoặc mở trình duyệt nếu Owner cho phép), ghi ngày chụp, lưu vào
      `.ai/work/<VIỆC>/anh/`.
@@ -34,4 +34,4 @@ Vào: `task.md` của việc (hoặc một chủ đề). Ra: trang `.ai/knowledg
 - Chép thông tin cá nhân hay ảnh có mặt người vào kiến thức.
 
 ## Xong khi
-Dòng `KB` đã điền, mọi chỗ lệch đã thành câu hỏi, cổng phương án được kiểm (danh sách trong `.claude/rules/02-quy-trinh.md`).
+Dòng `KB` đã điền, mọi chỗ lệch đã thành câu hỏi, cổng phương án được kiểm (danh sách trong `.agents/rules/02-quy-trinh.md`).

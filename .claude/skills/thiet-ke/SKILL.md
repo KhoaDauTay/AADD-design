@@ -11,7 +11,7 @@ Vào: `plan.md` đã duyệt (việc `nhỏ`: `task.md` có `Duyệt`; việc `l
 `AI · <VIỆC>`, bảng `Bằng chứng` trong `progress.md`.
 
 ## Trước khi ghi
-1. Kiểm **cổng thiết kế** (danh sách trong `.claude/rules/02-quy-trinh.md`). Đỏ → dừng, nói thiếu gì.
+1. Kiểm **cổng thiết kế** (danh sách trong `.agents/rules/02-quy-trinh.md`). Đỏ → dừng, nói thiếu gì.
 2. Có skill Figma của plugin (ví dụ `figma-use`, `figma-generate-design`) → nạp trước lần ghi đầu tiên.
 3. Mở file ở dòng `File Figma`. Chưa có trang `AI · <VIỆC>` → tạo, ghi tên trang vào dòng `Trang AI` trong `task.md`. Không có quyền
    sửa file → tạo file nháp mới, ghi link vào `Trang AI`, báo Owner.

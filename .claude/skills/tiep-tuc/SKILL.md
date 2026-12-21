@@ -9,7 +9,7 @@ argument-hint: '<VIỆC | tên thư mục việc>'
 Không có mã việc → chạy skill `bang-viec`, rồi hỏi Owner chọn việc nào. Dừng ở đó.
 
 Skill này chỉ **nạp lại ngữ cảnh và báo cáo**. Không sửa file, không ghi Figma, không ghi tracker. Chỉ làm bước tiếp khi Owner bảo,
-theo `.claude/rules/02-quy-trinh.md`.
+theo `.agents/rules/02-quy-trinh.md`.
 
 ## Các bước
 1. Kiểm `.ai/work/<VIỆC>/` có tồn tại. Không có → nói vậy, gợi ý chạy `nhan-viec`, dừng.

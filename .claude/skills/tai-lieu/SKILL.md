@@ -8,7 +8,7 @@ argument-hint: '<chủ đề, người đọc>'
 
 ## Các bước
 1. Hỏi (nếu chưa rõ): ai đọc, họ cần làm gì sau khi đọc, độ dài mong muốn.
-2. Lấy nội dung từ nguồn có thẩm quyền (thứ tự trong `.claude/rules/01-nguon-su-that.md`); mỗi khẳng định quan trọng dẫn nguồn.
+2. Lấy nội dung từ nguồn có thẩm quyền (thứ tự trong `.agents/rules/01-nguon-su-that.md`); mỗi khẳng định quan trọng dẫn nguồn.
 3. Bố cục: điều quan trọng nhất trước; một đoạn một ý; dùng bảng khi so sánh, sơ đồ khi có luồng hoặc quan hệ, ảnh khung Figma khi nói
    về giao diện.
 4. Phần giải thích được phép dài để người đọc thật sự hiểu; không tham chiếu trống kiểu "xem mục 3", nói lại ý bằng một câu.

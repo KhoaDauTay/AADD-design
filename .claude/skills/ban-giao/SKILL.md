@@ -11,7 +11,7 @@ Vào: việc có `Chốt thiết kế: Owner, <ngày>`, khung đã nằm ở tra
 nếu cần), người đọc là dev và QA.
 
 ## Các bước
-1. Kiểm **cổng bàn giao** (danh sách trong `.claude/rules/02-quy-trinh.md`). Khung còn ở trang AI → nhắc Owner chuyển, chờ link mới.
+1. Kiểm **cổng bàn giao** (danh sách trong `.agents/rules/02-quy-trinh.md`). Khung còn ở trang AI → nhắc Owner chuyển, chờ link mới.
 2. Lấy cấu trúc, biến và ảnh chụp từng khung qua connector Figma, từ **link chính thức** (không phải trang AI).
 3. Viết `ban-giao.md` với đủ các mục bắt buộc dưới đây. Mục không áp dụng → ghi `không áp dụng: <lý do>`.
 4. Dò lại: mọi tiêu chí trong `task.md` thấy được ở mục nào của spec.

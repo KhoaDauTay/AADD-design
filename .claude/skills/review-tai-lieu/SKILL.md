@@ -11,7 +11,7 @@ Vào: một sản phẩm, mục đích và người đọc của nó. Ra: phát 
 `Sổ phát hiện` trong `progress.md` khi có việc, mã `Q<vòng>-<số>`.
 
 ## Các bước
-1. **Đóng khung**: nó để làm gì, ai đọc, quyết định nào đang chờ nó. Nguồn đối chiếu: `.claude/rules/01-nguon-su-that.md`. Không rõ mục
+1. **Đóng khung**: nó để làm gì, ai đọc, quyết định nào đang chờ nó. Nguồn đối chiếu: `.agents/rules/01-nguon-su-that.md`. Không rõ mục
    đích → hỏi Owner trước khi review.
 2. **Độc lập**: không review sản phẩm do chính cuộc trò chuyện này viết. Mở cuộc trò chuyện mới, chỉ đưa sản phẩm, mục đích, người đọc,
    nguồn và sổ phát hiện cũ. Không làm được → ghi `không độc lập`.

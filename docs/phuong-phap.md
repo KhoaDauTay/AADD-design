@@ -84,7 +84,7 @@ Một agent đóng nhiều vai trong cùng cuộc trò chuyện **không** phả
 2. **Mỗi tuần hoặc mỗi tháng**, Owner (hoặc agent theo yêu cầu) đọc số đo và sổ phát hiện của các việc đã đóng: lỗi nào lặp lại, lỗi
    nào lọt tới bản dựng.
 3. **Bài học**: lỗi lặp lại hoặc gây hại thành một dòng trong `.ai/memory/MEMORY.md`; khi đã chứng minh có ích thì đề xuất thành luật
-   trong `.claude/` (Owner sửa).
+   trong `.agents/` (Owner sửa).
 
 ## 8. Giả thuyết cần đo
 

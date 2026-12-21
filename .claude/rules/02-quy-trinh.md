@@ -76,7 +76,7 @@ Chép từ `.ai/work/_template/`. Đúng bốn file, không thêm file cùng vai
 ## Giới hạn
 - Vòng sửa–kiểm và vòng review: tối đa 3. Hết 3 vòng, hoặc hai vòng liền không tiến → dừng, báo Owner.
 - Đừng lặp lại y nguyên cách vừa hỏng; đổi giả thuyết trước.
-- Đọc thì cứ làm. Ghi ra ngoài workspace: theo `.claude/governance/muc-tu-chu.md`.
+- Đọc thì cứ làm. Ghi ra ngoài workspace: theo `.agents/rules/04-muc-tu-chu.md`.
 - Trước khi làm lại một thao tác ghi bị ngắt giữa chừng, đọc lại trạng thái: có thể nó đã xong.
 
 ## Review độc lập

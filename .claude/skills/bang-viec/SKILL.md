@@ -25,7 +25,7 @@ Không sửa file, không ghi ra ngoài. Cổng đỏ thì báo, không vá. Có
    | `nghiên cứu` | mọi bước | đóng |
 
    Dòng `Bước` không bắt đầu bằng số (việc không theo mẫu): ghi `không theo mẫu`, không kiểm cổng; tóm tắt một câu từ dòng `Đang ở`.
-3. Kiểm cổng theo danh sách trong `.claude/rules/02-quy-trinh.md`, **từng việc một**, bằng cách đọc file. Giữ lại các điều chưa đạt.
+3. Kiểm cổng theo danh sách trong `.agents/rules/02-quy-trinh.md`, **từng việc một**, bằng cách đọc file. Giữ lại các điều chưa đạt.
 4. `Câu hỏi mở` chưa đánh dấu, dòng `Duyệt: chờ`, chưa có `Chốt thiết kế`: đó là điều chờ Owner.
 
 ## Kết quả
