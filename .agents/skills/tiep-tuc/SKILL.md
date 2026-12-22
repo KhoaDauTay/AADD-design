@@ -1,18 +1,21 @@
 ---
 name: tiep-tuc
-description: Tiếp tục một việc trong cuộc trò chuyện mới - đọc tiến độ, tiêu chí và quyết định của việc, kiểm cổng tiếp theo, báo đang ở đâu, bước tiếp theo và điều đang chờ Owner. Chỉ đọc; không làm tiếp cho tới khi Owner bảo. Dùng khi Owner nói "tiếp tục <VIỆC>", "đang làm tới đâu rồi", hoặc gõ /tiep-tuc <VIỆC>.
+description: Tiếp tục một việc trong cuộc trò chuyện mới - tìm việc theo tên hay mã, đọc tiến độ, báo ngắn đang ở đâu, rồi làm luôn bước tiếp theo nếu không phải chờ Owner. Chỉ hỏi tình hình thì chỉ báo cáo. Dùng khi Owner nói "làm tiếp cái poster", "tiếp tục <VIỆC>", "đang làm tới đâu rồi", hoặc gõ /tiep-tuc <VIỆC>.
 argument-hint: '<VIỆC | tên thư mục việc>'
 ---
 
-# tiep-tuc — nhặt lại một việc (chỉ đọc)
+# tiep-tuc — nhặt lại một việc
 
-Không có mã việc → chạy skill `bang-viec`, rồi hỏi Owner chọn việc nào. Dừng ở đó.
+**Tìm việc.** Owner thường gọi bằng tên ("cái poster", "web quán cà phê"), không bằng mã. So lời nói với tên thư mục trong `.ai/work/`, dòng
+tiêu đề và `Muốn gì` của `viec.md`, tiêu đề của `task.md`. Khớp một việc → dùng luôn, nói tên việc. Khớp nhiều → hỏi chọn. Không nói việc nào:
+chỉ có một việc đang dở thì dùng luôn, có nhiều thì chạy skill `bang-viec` rồi hỏi.
 
-Skill này chỉ **nạp lại ngữ cảnh và báo cáo**. Không sửa file, không ghi Figma, không ghi tracker. Chỉ làm bước tiếp khi Owner bảo,
-theo `.agents/rules/02-quy-trinh.md`.
+**Làm hay chỉ báo.** "Làm tiếp", "tiếp tục" là lời bảo làm: báo ngắn rồi làm luôn. "Tới đâu rồi", "còn gì" là câu hỏi: chỉ đọc và báo.
 
 ## Các bước
-1. Kiểm `.ai/work/<VIỆC>/` có tồn tại. Không có → nói vậy, gợi ý chạy `nhan-viec`, dừng.
+1. Kiểm `.ai/work/<VIỆC>/` có tồn tại. Không có → xem `.ai/archive/` có thư mục tên đó không (chỉ xem tên): có thì hỏi Owner mở
+   lại không; không có thì nói vậy và hỏi có làm mới không.
+   Việc có `viec.md` (đường nhanh): đọc file đó, báo trong ba dòng, bỏ qua các bước dưới.
 2. Đọc theo thứ tự, chỉ những file này:
    - `progress.md`: dòng `Bước`, `Đang ở`, `Bước tiếp theo`, `Vòng review`, mục `Đã thử mà hỏng`, sổ phát hiện gần nhất;
    - `task.md`: `Loại`, `Duyệt`, `File Figma`, `Trang AI`, các tiêu chí, `Câu hỏi mở` chưa đánh dấu;
@@ -35,4 +38,9 @@ Chờ Owner: <câu hỏi mở, duyệt, chốt…> (để trống nếu không c
 Figma: <link trang AI hoặc trang chính thức>
 ```
 
-Kết thúc bằng một câu hỏi: "Làm tiếp <bước tiếp theo> nhé?". Không tự bắt đầu.
+## Rồi làm tiếp
+Owner đã bảo làm thì bắt đầu `Bước tiếp theo` ngay bằng skill của bước đó. Chỉ dừng và hỏi **một** câu khi:
+- đang chờ Owner: câu hỏi mở, duyệt phương án, chọn hướng, chốt, chuyển khung sang trang chính thức;
+- cổng đỏ vì điều chỉ Owner gỡ được (đỏ vì thiếu ghi chép thì tự làm nốt phần thiếu, không sửa file chỉ để qua cổng);
+- bước tiếp ghi ra ngoài hoặc cần hỏi trước theo `.agents/rules/04-muc-tu-chu.md`;
+- bước tiếp là review mà chính cuộc trò chuyện này đã vẽ: nhờ Owner mở cuộc trò chuyện mới và nói "làm tiếp <tên việc>".

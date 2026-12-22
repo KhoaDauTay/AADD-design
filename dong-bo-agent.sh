@@ -26,8 +26,8 @@ cp -r .agents/skills .claude/skills
 cat > .claude/README.md <<'EOF'
 # .claude/ — bản chép tự động, đừng sửa ở đây
 
-`rules/` và `skills/` được chép từ `.agents/` bằng `bash dong-bo-agent.sh`.
-Muốn sửa luật hay skill: sửa trong `.agents/`, rồi chạy lại script.
+`rules/` và `skills/` được chép từ `.agents/`.
+Muốn sửa luật hay skill: sửa trong `.agents/`, rồi bấm đúp `cap-nhat-claude.bat` ở thư mục gốc.
 EOF
 echo "Đã chép: $(find .claude/rules -type f | wc -l) file luật, $(find .claude/skills -name SKILL.md | wc -l) skill."
 bash "$0" --kiem

@@ -42,7 +42,7 @@ designer Việt Nam. Các trang được đọc qua công cụ tóm tắt; mở 
 - Google ghi rõ tính năng tự duyệt web của Gemini có thể báo xong khi chưa xong; lúc kiểm, tính năng này chỉ có ở Mỹ và Ấn Độ.
 - Vì vậy con số "còn sót 17" cũng chỉ là lời agent. Nên kiểm lại cả 100 mục, không chỉ 17.
 
-## 2. Workspace đang lệch ở đâu
+## 2. Workspace lệch ở đâu lúc nghiên cứu (đã sửa phần lớn cùng ngày: đường nhanh, sáu câu mở đầu, một file việc)
 
 | Thực tế | Workspace hiện nay | Đề xuất |
 |---|---|---|

@@ -11,7 +11,7 @@ Vào: `task.md` đã qua cổng phương án, trang kiến thức liên quan. Ra
 (phác thảo nhanh để minh hoạ hướng đi thì được, trong trang AI, ghi rõ là phác thảo).
 
 ## Các bước
-1. Kiểm **cổng phương án** (danh sách trong `.agents/rules/02-quy-trinh.md`). Đỏ → quay lại bước nhận việc; không lập phương án trên
+1. Kiểm **cổng phương án** (danh sách trong `.agents/quy-trinh/day-du.md`). Đỏ → quay lại bước nhận việc; không lập phương án trên
    yêu cầu chưa rõ.
 2. Viết **người dùng và tình huống**: ai, đang làm gì, vì sao cần, trong điều kiện nào (thiết bị, mức thành thạo, áp lực thời gian).
    Dẫn nguồn (nghiên cứu, PO, dữ liệu dùng). Không có nguồn → ghi là giả định, đưa vào `Câu hỏi mở` nếu nó quan trọng.
@@ -41,5 +41,5 @@ Mỗi lần một câu hỏi, kèm đề xuất mặc định. Đừng hỏi đi
 đổi phương án.
 
 ## Xong khi
-Owner nói duyệt → ghi `Duyệt: Owner, <YYYY-MM-DD>` vào `plan.md` → **cổng thiết kế** xanh. Phương án đổi đáng kể sau đó → xin duyệt
+Owner nói duyệt → ghi `Duyệt: Owner, <YYYY-MM-DD>` vào `plan.md` → **cổng thiết kế** xanh. → `progress.md` ghi `Bước: 4`. Phương án đổi đáng kể sau đó → xin duyệt
 lại.

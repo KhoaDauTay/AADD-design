@@ -9,7 +9,8 @@ argument-hint: '[<VIỆC> ...]'
 Không sửa file, không ghi ra ngoài. Cổng đỏ thì báo, không vá. Có thể truyền một hoặc vài mã việc; không truyền → tất cả.
 
 ## Các bước
-1. Liệt kê các thư mục trong `.ai/work/` (bỏ `_template`).
+1. Liệt kê các thư mục trong `.ai/work/` (bỏ thư mục bắt đầu bằng `_`). Việc có `viec.md` là đường nhanh: chỉ lấy `Trạng thái`,
+   `Bước tiếp theo`, số mục còn thiếu nội dung và link Figma; không kiểm cổng. Việc `đã chốt` gom vào một dòng cuối bảng, gợi ý đóng bằng skill `dong-viec`.
 2. Mỗi việc: lấy số đầu dòng `Bước` trong `progress.md` và `Loại` trong `task.md`, chọn **cổng tiếp theo**:
 
    | Loại | Bước | Cổng tiếp theo |
@@ -17,25 +18,27 @@ Không sửa file, không ghi ra ngoài. Cổng đỏ thì báo, không vá. Có
    | `đầy đủ` | 1–2 | phương án |
    | `đầy đủ` | 3 | thiết kế |
    | `đầy đủ` | 4–5 | trình |
-   | `đầy đủ` | 6 | bàn giao |
-   | mọi loại | 7–9 | đóng |
+   | `đầy đủ` | 6–7 | bàn giao |
+   | `đầy đủ`, `nhỏ`, `lỗi` | 8–9 | đóng |
    | `nhỏ`, `lỗi` | 1–3 | thiết kế |
    | `nhỏ`, `lỗi` | 4–5 | trình |
-   | `nhỏ`, `lỗi` | 6 | bàn giao |
+   | `nhỏ`, `lỗi` | 6–7 | bàn giao |
    | `nghiên cứu` | mọi bước | đóng |
    | `ấn phẩm` | 1–2 | phương án |
    | `ấn phẩm` | 3 | thiết kế |
-   | `ấn phẩm` | 4–6 | trình (bước 6: duyệt từng ấn phẩm) |
-   | `ấn phẩm` | 7 | xuất in |
+   | `ấn phẩm` | 4–5 | trình |
+   | `ấn phẩm` | 6–7 | xuất in (bước 6: chờ Owner duyệt từng ấn phẩm) |
    | `ấn phẩm` | 8–9 | đóng |
    | `website` | như `đầy đủ` | như `đầy đủ` |
-   | `đào tạo` | 1 | Owner duyệt lộ trình |
-   | `đào tạo` | 2–6 | đóng |
+   | `đào tạo` | 1–2 | Owner duyệt lộ trình |
+   | `đào tạo` | 3–6 | đóng |
    | `đồng bộ` | mọi bước | đóng (tiến độ: đếm `kiem_lai` trong `doi-chieu.csv`) |
 
    Dòng `Bước` không bắt đầu bằng số (việc không theo mẫu): ghi `không theo mẫu`, không kiểm cổng; tóm tắt một câu từ dòng `Đang ở`.
-3. Kiểm cổng theo danh sách trong `.agents/rules/02-quy-trinh.md`, **từng việc một**, bằng cách đọc file. Giữ lại các điều chưa đạt.
-4. Việc có `danh-sach.csv` hoặc `doi-chieu.csv`: đếm số dòng theo `trang_thai` (ví dụ `30: 8 đã duyệt, 12 chờ duyệt, 4 cần sửa, 6 chưa làm`).
+3. Kiểm cổng theo danh sách trong `.agents/quy-trinh/day-du.md`, **từng việc một**, bằng cách đọc file. Giữ lại các điều chưa đạt.
+4. Việc có `danh-sach.csv`: đếm số dòng theo `trang_thai` (ví dụ `30: 8 đã duyệt, 12 chờ duyệt, 4 cần sửa, 6 chưa làm`). Có dòng `đã duyệt`
+   thì kiểm thêm cổng xuất in cho riêng các dòng đó, dù cả lô còn ở bước trước.
+   Việc có `doi-chieu.csv`: đếm theo **mã mục**, theo năm nhóm ở mục 5 của skill `dong-bo-du-lieu`; không đếm số dòng.
    Việc có `Hạn`: so với hôm nay; còn ít hơn số ngày cần (ấn phẩm: so với `Hạn chốt file`) → đánh dấu `TRỄ` hoặc `SÁT HẠN`.
 5. `Câu hỏi mở` chưa đánh dấu, dòng `Duyệt: chờ`, chưa có `Chốt thiết kế`: đó là điều chờ Owner.
 

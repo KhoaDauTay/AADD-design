@@ -1,0 +1,91 @@
+---
+name: hinh-va-icon
+description: Làm phần hình cho thiết kế để nó giàu, có chất liệu, không phẳng - bộ icon vẽ riêng cùng một hệ nét, ảnh đặc biệt tạo bằng AI theo một bối cảnh ánh sáng chung, minh hoạ vector, hoạ tiết, ghép chữ vào ảnh. Dùng khi designer nói "vẽ icon", "làm bộ icon", "cần ảnh đặc biệt", "ảnh cho đẹp", "minh hoạ", "design đơn giản quá", "nhìn phẳng quá", "thêm chất liệu", và khi khoi-web hay một ấn phẩm nháp cần hình mà chưa có.
+argument-hint: '<cần hình gì> cho <thiết kế nào> [link Figma]'
+---
+
+# hinh-va-icon — phần hình của thiết kế
+
+Thiết kế nhìn nghèo thường vì ba thứ: hình ghép từ khối đơn giản, mọi thứ nằm cùng một mặt phẳng, và mỗi hình một kiểu. Skill này chữa ba
+thứ đó.
+
+## 1. Hỏi một lần, trước mọi thứ
+Ảnh AI cần designer đồng ý (`.agents/rules/04-muc-tu-chu.md`). Hỏi gọn một câu, kèm đề xuất: "Mình tạo khoảng 8 ảnh AI cho bản nháp nhé? Tốn
+tín dụng AI của Figma." Designer đã xin ảnh AI trong chính yêu cầu này thì không hỏi lại. Không đồng ý → dùng ảnh của team, vector và icon.
+
+Có ảnh thật (sản phẩm, quán, người) thì **ảnh thật luôn thắng**. Ảnh AI không được thay cho ảnh sản phẩm trên trang bán thật: khách mua
+theo ảnh, mà món thật không giống ảnh. Dùng cho bản nháp, không khí, nền, chất liệu, và ghi rõ là ảnh AI.
+
+## 2. Một thế giới hình
+Viết ba dòng vào `viec.md` trước khi tạo hình đầu tiên:
+- **Nơi chốn**: một chỗ có thật trong đời sống của khách, với vật liệu gọi được tên. "Thềm nhà lát gạch bông", không phải "nền hiện đại".
+- **Ánh sáng và góc máy**: một câu, chép nguyên vào mọi câu lệnh. Đây là thứ làm cả bộ ảnh trông như chụp cùng một buổi.
+- **Màu**: màu của giao diện lấy từ ảnh ra, không chọn riêng.
+
+Rồi chia vai cho từng hình. Trang nào cũng cần khác cỡ và khác khoảng cách nhìn:
+
+| Vai | Số lượng | Là gì |
+|---|---|---|
+| Toàn cảnh | 1 | đặt khách vào nơi chốn; chừa một bề mặt trống có thật để đặt chữ |
+| Từng món | mỗi món 1 | cùng góc máy, cùng tỉ lệ, đổi nền hoặc màu gạch để phân biệt |
+| Cận cảnh | 1 | một chi tiết làm người ta muốn chạm: nước chảy, thớ gỗ, sợi vải |
+| Đổi giờ, đổi tâm trạng | 1 | tối, mưa, trong nhà; cho đoạn cuối hoặc giỏ hàng |
+| Kể bằng dấu vết | 0–1 | hết hàng thì là vệt nước còn lại, không phải chữ "Hết" |
+
+## 3. Tạo ảnh
+1. Câu lệnh viết bằng tiếng Anh, theo thứ tự: góc máy và loại ảnh → chủ thể và chất liệu → nơi chốn → **chủ thể chiếm bao nhiêu phần khung, nằm
+   ở đâu, chỗ nào để trống** → câu ánh sáng chung → "tactile texture, fine film grain" → "No people, no text, no logos".
+2. Không xin chữ, số, thước, bảng giá trong ảnh: máy vẽ sai. Những thứ đó vẽ bằng lớp thật đè lên.
+3. Không nhắc tên nghệ sĩ, thương hiệu, phim. Không tạo mặt người giống người thật.
+4. Kết nối Figma có công cụ tạo ảnh (`generate_image`): tạo thẳng vào file nháp. Không có thì viết câu lệnh theo `nhan-tai-nguyen` mục C.
+5. Khổ điện thoại cần **ảnh mở đầu riêng, khung dọc**. Cắt từ ảnh ngang thì mất chủ thể.
+6. Tải ảnh gốc về `source_input/tai-nguyen/<VIỆC>/` ngay (link chỉ sống vài ngày), ghi sổ nguồn gốc theo `nhan-tai-nguyen`: `anh_ai` = có, kèm
+   câu lệnh. Đem in thì tính khổ in tối đa: ảnh khoảng 1500 px chỉ in rõ được chừng 13 cm ở 300 dpi.
+7. **Mở ảnh gốc ra xem** trước khi dựng: ảnh nhỏ xem trước giấu lỗi. Tìm quai thừa, bàn tay lạ, chữ rác, món này khác món kia. Ghi toạ độ của
+   bề mặt sẽ đặt chữ.
+
+## 4. Bộ icon
+Icon trong một thiết kế là một họ. Chọn **một** hệ rồi giữ cho cả bộ:
+
+| Điều phải chốt | Ví dụ đã dùng được |
+|---|---|
+| Lưới | 48×48, chừa mép 4 |
+| Nét | 2,5, đầu tròn, góc nối tròn; bản hiển thị cỡ 24 thì nét khoảng 1,7 |
+| Dấu riêng | tiệm dép: mảng màu nhấn lệch xuống phải 3–4 px. **Đừng chép lại**: lấy dấu từ vật liệu của việc này, như nét hở kiểu khắc gỗ, góc gấp kiểu giấy, chấm kiểu in lưới |
+| Góc nhìn | tất cả nhìn thẳng, hoặc tất cả nhìn từ trên |
+
+- Vẽ icon bằng SVG rồi đưa vào Figma bằng `createNodeFromSvg`, biến thành component tên `icon / <Tên>`, xếp trên một bảng có cả cỡ lớn và cỡ 24.
+  Tự vẽ thì cả bộ đều nét và không tốn tín dụng.
+- Công cụ tạo vector (`generate_vector_illustration`) hợp với một hình khó hoặc minh hoạ lớn. Tạo từng icon một bằng nó thì dễ lệch nét.
+- Chọn hình theo **đồ vật của ngành**: giỏ nhựa đi chợ thay cho xe đẩy siêu thị. Đừng dùng tên lửa, bóng đèn, bắt tay.
+- Hai người nhìn hai giây mà đoán khác nhau thì phải có chữ đi kèm. Icon là đồ phụ, không thay chữ.
+- Thư viện của team đã có bộ icon thì dùng bộ đó, không vẽ bộ mới.
+
+```js
+// một icon: mảng màu nằm dưới, nét nằm trên
+const svg = `<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g fill="#F7BE3B"><path d="M9 23h36l-4 19a3 3 0 0 1-3 2H16a3 3 0 0 1-3-2z"/></g>
+<g stroke="#12332A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 19h36l-4 19a3 3 0 0 1-3 2H12a3 3 0 0 1-3-2z"/><path d="M13 19c0-9 4-14 10-14s10 5 10 14M17 25v9M23 25v9M29 25v9"/></g></svg>`;
+const c = figma.createComponentFromNode(figma.createNodeFromSvg(svg)); c.name = "icon / Giỏ";
+```
+
+## 5. Ghép vào thiết kế
+- **Chữ thuộc về ảnh**: in lên tấm thảm, viết trên hoá đơn giấy, đặt cạnh thước thật. Tránh phủ một lớp đen mờ lên ảnh rồi đè chữ trắng.
+- **Ba lớp sâu**: nền ảnh, vật thể, rồi thứ nằm đè lên mép hai lớp kia (tem giá, nhãn giấy có bóng đổ).
+- **Đổi nhịp**: ảnh tràn viền, rồi khoảng lặng một màu, rồi lưới nhiều ô không đều nhau. Không để hai đoạn liền nhau cùng một bố cục.
+- Bóng đổ của lớp vẽ cùng hướng với nắng trong ảnh.
+- Chế độ hoà `MULTIPLY` làm chữ trông như mực in, nhưng làm chữ tối thêm chìm trong bóng. Đo trước khi giữ.
+
+## 6. Soát
+- **Đo tương phản trên điểm ảnh thật**, ở chỗ sáng nhất và chỗ tối nhất dưới chữ: chữ to từ 3:1, chữ thường từ 4,5:1. Nhìn bằng mắt không đủ.
+- Chữ chỉ có một màu chạy qua cả bóng lẫn nắng: thử màu kem hoặc trắng trước, chữ tối hay chìm.
+- Nhãn, nút có che mất món hàng không. Ảnh cùng một món ở các đoạn có khác nhau quá không.
+- Che hết chữ đi: còn biết đây là ngành gì không? Không thì phần hình chưa làm được việc.
+
+## 7. Tiết kiệm lượt gọi Figma
+Tạo ảnh, vẽ, chụp ảnh màn hình có thể đều bị tính lượt; gói Starter hết rất nhanh. Giữ lại ít nhất **ba lượt cuối** cho: dựng, sửa, chụp lại. Trang có
+nhiều ảnh thì ảnh chụp trong lệnh vẽ bị bỏ vì quá nặng: chụp từng đoạn ở tỉ lệ nhỏ, hoặc dùng lệnh chụp trả về đường tải.
+
+## Báo
+Hình trước. Rồi: mấy ảnh AI, có tốn tín dụng, ảnh nào cần thay bằng ảnh thật trước khi dùng, điều gì chưa kiểm được.

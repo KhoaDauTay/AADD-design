@@ -7,6 +7,10 @@ Gói dự án (`projects/<tên>/quy-dinh.md`) chỉ được siết chặt hơn,
 |---|---|
 | Đọc file Figma, tài liệu, ticket, ghi chép nghiên cứu (trừ bí mật) | TỰ LÀM |
 | Ghi `.ai/work/<VIỆC>/*` | TỰ LÀM |
+| Ghi điều học được về Owner vào `.ai/memory/nguoi-dung.md` | LÀM RỒI BÁO |
+| Ghi file, ghi nhớ ra ngoài thư mục workspace (trừ Figma và chỗ Owner đồng ý) | CẤM |
+| Thêm vào `nen-tang.md`, `nha-in.md` của gói dự án điều Owner vừa nói hoặc vừa kiểm được | LÀM RỒI BÁO |
+| Tạo gói dự án mới, sửa file khác trong `projects/` | HỎI TRƯỚC |
 | Tạo trang `AI · <VIỆC>` trong file làm việc, hoặc file nháp mới cho việc | LÀM RỒI BÁO |
 | Vẽ, sửa, xoá khung do chính agent tạo trong trang AI của việc | LÀM RỒI BÁO |
 | Sửa khung do người khác tạo, kể cả trong file làm việc | HỎI TRƯỚC |

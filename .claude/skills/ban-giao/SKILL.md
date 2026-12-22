@@ -11,7 +11,7 @@ Vào: việc có `Chốt thiết kế: Owner, <ngày>`, khung đã nằm ở tra
 nếu cần), người đọc là dev và QA.
 
 ## Các bước
-1. Kiểm **cổng bàn giao** (danh sách trong `.agents/rules/02-quy-trinh.md`). Khung còn ở trang AI → nhắc Owner chuyển, chờ link mới.
+1. Kiểm **cổng bàn giao** (danh sách trong `.agents/quy-trinh/day-du.md`). Khung còn ở trang AI → nhắc Owner chuyển, chờ link mới.
 2. Lấy cấu trúc, biến và ảnh chụp từng khung qua connector Figma, từ **link chính thức** (không phải trang AI).
 3. Viết `ban-giao.md` với đủ các mục bắt buộc dưới đây. Mục không áp dụng → ghi `không áp dụng: <lý do>`.
 4. Dò lại: mọi tiêu chí trong `task.md` thấy được ở mục nào của spec.
@@ -38,3 +38,14 @@ nếu cần), người đọc là dev và QA.
 ## Xong khi
 Đủ mười mục, mọi tiêu chí truy được tới spec, Owner đã đọc. Ghi link spec vào `progress.md`, `Bước: 8` (hoặc 9 nếu bỏ qua kiểm bản
 dựng).
+
+## Thêm cho việc `website`
+Ngoài mười mục bắt buộc, spec website có:
+- Sơ đồ trang và danh mục trang (đường dẫn, mục đích), lấy từ `plan.md`.
+- Danh mục khối: mỗi khối, các biến thể theo khổ, trang nào dùng, nội dung nào là cố định và nội dung nào cần sửa được (để dev làm phần
+  quản trị nội dung nếu có).
+- Hành vi theo khổ: điểm chuyển khổ, khối nào xếp lại, ẩn hay thu gọn trên điện thoại.
+- Với mỗi trang: tiêu đề và mô tả cho công cụ tìm kiếm, ảnh chia sẻ mạng xã hội, form gửi đi đâu (hỏi người yêu cầu).
+- Tài nguyên xuất: ảnh (định dạng, kích thước 1x/2x), icon SVG, font và giấy phép web; nguồn gốc ảnh lấy từ sổ nguồn gốc.
+
+Việc `ấn phẩm` không dùng skill này; dùng `xuat-file-in`.

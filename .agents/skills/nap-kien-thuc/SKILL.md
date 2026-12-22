@@ -34,4 +34,12 @@ Vào: `task.md` của việc (hoặc một chủ đề). Ra: trang `.ai/knowledg
 - Chép thông tin cá nhân hay ảnh có mặt người vào kiến thức.
 
 ## Xong khi
-Dòng `KB` đã điền, mọi chỗ lệch đã thành câu hỏi, cổng phương án được kiểm (danh sách trong `.agents/rules/02-quy-trinh.md`).
+Dòng `KB` đã điền, mọi chỗ lệch đã thành câu hỏi, cổng phương án được kiểm (danh sách trong `.agents/quy-trinh/day-du.md`). Cổng xanh → ghi
+`Bước: 3` vào `progress.md`.
+
+## Thêm cho việc `ấn phẩm` và `website`
+- Đọc `projects/<tên>/thuong-hieu.md`. Thiếu màu in (CMYK/Pantone) hay font chưa rõ giấy phép → `Câu hỏi mở`.
+- Việc `ấn phẩm`: đọc `projects/<tên>/nha-in.md` cho nhà in sẽ dùng; thiếu thông số → hỏi Owner trước khi qua cổng. Tìm ấn phẩm cũ của
+  cùng sự kiện hay cùng loại (ảnh chụp, file Figma) để giữ nhất quán.
+- Việc `website`: chụp site đang chạy (nếu có), liệt kê đường dẫn đang được quảng cáo hay in trên ấn phẩm (không được đổi tuỳ tiện).
+- Liệt kê nguyên liệu đã có trong `source_input/tai-nguyen/so-nguon-goc.csv` dùng lại được; nguyên liệu còn thiếu ghi vào `plan.md`.

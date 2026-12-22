@@ -22,4 +22,4 @@ Vào: spec bàn giao, link Figma chính thức, bản dựng (môi trường tes
 6. Trình Owner bảng lệch, đề xuất gửi gì cho dev. Agent không tự tạo ticket hay bình luận.
 
 ## Xong khi
-Owner đồng ý kết quả (hết `chặn`, hoặc Owner chấp nhận phần còn lại). Ghi vào `progress.md` và chuyển `Bước: 9`.
+Owner đồng ý kết quả (hết `chặn`, hoặc Owner chấp nhận phần còn lại). Ghi vào `progress.md` và chuyển `Bước: 9`. Tiếp theo: skill `dong-viec`.

@@ -38,6 +38,8 @@ Mỗi công cụ giỏi một việc: Gemini hay ChatGPT tạo ảnh, Canva có 
 - Ảnh trong thiết kế phải truy được về một dòng trong sổ; review sẽ kiểm điều này.
 
 ## C. Viết câu lệnh tạo ảnh để chạy ở nơi khác
+Tạo thẳng trong Figma, hoặc cần cả bộ ảnh và icon ăn khớp nhau: dùng `hinh-va-icon`.
+
 Khi Owner muốn tạo ảnh bằng Gemini, ChatGPT, Firefly, Midjourney hay tính năng tạo ảnh của Figma:
 1. Viết câu lệnh bám key visual đã duyệt và `thuong-hieu.md`: chủ thể, bố cục, góc máy, ánh sáng, bảng màu (tên màu, không chỉ mã HEX),
    phong cách; **tỉ lệ khung và độ phân giải cần** theo khổ in; phần để trống cho chữ; điều cấm (không chữ, không logo, không người thật

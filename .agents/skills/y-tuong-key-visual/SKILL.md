@@ -35,4 +35,4 @@ Vào: `task.md` đã qua cổng phương án, `thuong-hieu.md`. Ra: phác thảo
 - Dùng ảnh chưa có quyền dùng trong phác thảo gửi ra ngoài; bản nội bộ dùng ảnh giữ chỗ và ghi rõ "ảnh giữ chỗ".
 
 ## Xong khi
-Có `Duyệt` cho một hướng, khung mẫu đã dựng, **cổng thiết kế** xanh.
+Có `Duyệt` cho một hướng, khung mẫu đã dựng, **cổng thiết kế** xanh. Ghi `Bước: 4` vào `progress.md`.

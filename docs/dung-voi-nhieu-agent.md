@@ -12,16 +12,17 @@ bản gốc** trong thư mục `.agents/`, và mỗi "cửa vào" chỉ trỏ v�
 
 ```
 .agents/rules/     ← BẢN GỐC của luật (6 file)
-.agents/skills/    ← BẢN GỐC của 22 skill
+.agents/skills/    ← BẢN GỐC của 28 skill
 AGENTS.md          ← cửa vào cho Codex, Cursor và các agent theo chuẩn AGENTS.md: bảo agent đọc 6 file luật
 GEMINI.md          ← cửa vào cho Gemini: nạp AGENTS.md và 6 file luật bằng dấu @
 CLAUDE.md          ← cửa vào cho Claude: nạp AGENTS.md và bộ nhớ
-.claude/rules, .claude/skills  ← BẢN CHÉP cho Claude, sinh bằng script, không sửa tay
+.claude/rules, .claude/skills  ← BẢN CHÉP cho Claude, có sẵn trong gói, không sửa tay
 ```
 
 Vì sao Claude cần bản chép? Thư mục `.agents/skills/` là nơi chuẩn chung mà Gemini CLI, Codex và Cursor đều đọc, nhưng đến thời điểm
 kiểm, Claude Code vẫn chỉ đọc `.claude/skills/` (đây là một yêu cầu tính năng đang mở trên GitHub của Claude Code). Claude desktop app
-khi thêm thư mục cũng nạp `.claude/rules/` và `.claude/skills/`. Script `dong-bo-agent.sh` chép bản gốc sang đó.
+khi thêm thư mục cũng nạp `.claude/rules/` và `.claude/skills/`. Gói đã có sẵn bản chép này; chỉ khi sửa luật hoặc skill mới
+cần bấm đúp `cap-nhat-claude.bat` để chép lại.
 
 ## 2. Agent nào đọc gì
 
@@ -78,14 +79,12 @@ chứng, kiến thức). Có thể dùng chúng cho việc nhỏ lẻ — độn
 Gemini app đang thay đổi nhanh: Gems chuyển dần sang dạng skill và plugin trong cuối năm 2026. Kiểm lại trước khi viết hướng dẫn cho
 team.
 
-## 6. Cho người bảo trì workspace
+## 6. Khi muốn sửa luật hoặc skill
 
-- **Chỉ sửa trong `.agents/`.** Không sửa `.claude/rules` hay `.claude/skills` bằng tay; chúng bị ghi đè mỗi lần đồng bộ.
-- Sau mỗi lần sửa luật hoặc skill, chạy trong Git Bash: `bash dong-bo-agent.sh`, rồi commit cả `.agents/` lẫn `.claude/`.
-- Kiểm nhanh xem hai bên có khớp không: `bash dong-bo-agent.sh --kiem`.
+- **Chỉ sửa trong `.agents/`**, rồi bấm đúp `cap-nhat-claude.bat` và mở cuộc trò chuyện mới. `.claude/rules` và `.claude/skills` bị ghi đè
+  mỗi lần chép.
 - Thêm một agent mới: chỉ cần một "cửa vào" trỏ về `.agents/`; không chép luật.
-- Designer không cần biết git. Người bảo trì giữ repo; designer nhận thư mục qua bản sao (clone sẵn giúp, hoặc thư mục đồng bộ
-  OneDrive/Google Drive). Đừng để hai người cùng sửa một việc trong `.ai/work/` ở hai bản sao khác nhau.
+- Mỗi người một thư mục riêng. Đừng để hai người cùng sửa một việc trong `.ai/work/` ở hai bản sao khác nhau.
 
 ## 7. Nguồn
 

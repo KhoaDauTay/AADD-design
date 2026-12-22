@@ -11,8 +11,8 @@
 - Trang AI: <tên trang `AI · <VIỆC>`, hoặc link file nháp>
 - KB: <trang đã đọc/viết, hoặc "không có gì liên quan">
 
-`Loại`: `đầy đủ` | `nhỏ` | `lỗi` | `ấn phẩm` | `website` | `đào tạo` | `nghiên cứu`. Việc `ấn phẩm` có thêm `danh-sach.csv` và phần
-creative brief (skill `brief-an-pham`). `Duyệt` ở đây chỉ dùng cho việc `nhỏ`; việc `đầy đủ` duyệt trong `plan.md`.
+`Loại`: `đầy đủ` | `nhỏ` | `lỗi` | `ấn phẩm` | `website` | `đào tạo` | `nghiên cứu` | `đồng bộ`. Việc `ấn phẩm` có thêm `danh-sach.csv` và phần
+creative brief (skill `brief-an-pham`). Việc `đồng bộ` có thêm `doi-chieu.csv`. `Duyệt` ở đây chỉ dùng cho việc `nhỏ`; việc `đầy đủ` duyệt trong `plan.md`.
 
 ## Mục tiêu
 <Xong thì điều gì phải đúng, một hai câu.>

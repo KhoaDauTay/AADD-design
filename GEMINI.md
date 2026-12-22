@@ -11,3 +11,4 @@ Gemini đọc file này mỗi phiên và nạp các file được trỏ bằng d
 @./.agents/rules/04-muc-tu-chu.md
 @./.agents/rules/05-luat-thiet-ke.md
 @./.ai/memory/MEMORY.md
+@./.ai/memory/nguoi-dung.md

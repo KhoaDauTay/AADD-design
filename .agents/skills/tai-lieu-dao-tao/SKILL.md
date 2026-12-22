@@ -45,4 +45,5 @@ Mặc định Markdown (dễ sửa, xuất PDF được). Owner muốn slide hay
 Tài liệu không chứa đường dẫn hay ghi chú nội bộ của agent.
 
 ## Xong khi
-Lộ trình đã duyệt, mỗi mục tiêu có bài học và bài tập, đã thử với một người và sửa chỗ kẹt, review không còn `SỬA`.
+Lộ trình đã duyệt, mỗi mục tiêu có bài học và bài tập, đã thử với một người và sửa chỗ kẹt, review không còn `SỬA`. Ghi `Bước` sau mỗi chặng: lộ trình duyệt → 3, viết xong
+→ 4, review xong → 5, thử xong → 6, rồi skill `dong-viec`.

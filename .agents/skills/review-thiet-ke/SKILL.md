@@ -16,7 +16,8 @@ Vào: một việc hoặc một link khung. Ra: phát hiện nhóm theo trục, 
 `Sổ phát hiện` trong `progress.md`; `Vòng review` tăng một.
 
 ## Các bước
-1. Lấy ảnh chụp và cấu trúc từng khung qua connector Figma. Nhìn ảnh, đừng chỉ đọc cấu trúc.
+1. Lấy ảnh chụp và cấu trúc từng khung qua connector Figma. Nhìn ảnh, đừng chỉ đọc cấu trúc. Tài khoản có hạn mức
+   theo tháng → chụp nhiều khung trong một lệnh; không đủ lượt thì nhờ Owner xuất ảnh khung thả vào chat, ghi rõ phần nào chưa kiểm được.
 2. Soát theo các trục dưới đây, từng tiêu chí một.
 3. Phân loại **sau khi** kiểm nguồn:
    - `SỬA`: lỗi thật, trong phạm vi việc, có căn cứ (tiêu chí, design system, nguyên tắc, số đo).
@@ -36,6 +37,20 @@ Vào: một việc hoặc một link khung. Ra: phát hiện nhóm theo trục, 
 6. **Nội dung chữ**: đúng thuật ngữ sản phẩm, nhất quán, thông báo lỗi nói chuyện gì xảy ra và làm gì tiếp; chữ dài không vỡ bố cục.
 7. **Sẵn sàng bàn giao**: tên khung và layer có nghĩa, auto layout, ghi chú đủ để dev hiểu mà không cần hỏi lại.
 
+## Trục thêm cho việc `ấn phẩm`
+8. **Thương hiệu**: logo đúng phiên bản, đúng khoảng trống; màu đúng; font đúng; logo đối tác đúng file gốc và thứ tự.
+9. **Sẵn sàng in**: khổ và lề tràn đúng `nha-in.md`; thông tin trong vùng an toàn; ảnh đủ độ phân giải ở kích thước in; chữ đủ lớn cho
+   khoảng cách xem; QR đủ cỡ và quét được.
+10. **Nhất quán cả lô**: mọi ấn phẩm cùng key visual, cùng thứ bậc chữ; nội dung chữ khớp nguồn từng ký tự (soát ngày, giờ, địa điểm).
+11. **Nguồn gốc nguyên liệu**: mọi ảnh, minh hoạ có dòng `dùng được` trong sổ nguồn gốc; ảnh AI có sự đồng ý của Owner.
+Với lô lớn: review theo **mẫu** — soát kỹ mọi ấn phẩm gốc, và ít nhất một ấn phẩm chuyển khổ cho mỗi gốc; soát nội dung chữ thì soát
+**tất cả**.
+Review xong, cập nhật `trang_thai` từng dòng: hết `SỬA` và mọi `HỎI` đã có câu trả lời → `chờ duyệt`; còn `SỬA` → `cần sửa`; còn chờ
+trả lời `HỎI` → giữ `chờ review`.
+
+## Trục thêm cho việc `website`
+- Mỗi trang đủ ba khổ; khối dùng lại thật sự là component; menu điện thoại, form, 404 có đủ; hành động chính thấy ngay ở màn hình đầu.
+
 ## Góc nhìn thứ hai (tuỳ chọn)
 `source_input/skill-library/` có skill phản biện hoặc soát theo nguyên tắc (ví dụ soát theo heuristic, soát lệch design system) → có thể
 chạy thêm như một góc nhìn thứ hai. Phát hiện của nó được ghi và phân loại như mọi phát hiện khác, không tự động là `SỬA`.
@@ -49,4 +64,4 @@ Tối đa 3 vòng. Từ vòng 2 chỉ soát phần đã đổi và các `SỬA` 
 Cần thêm vòng → chỉ khi Owner cho phép: dòng `Vòng thêm: Owner, <ngày>` trong `progress.md`.
 
 ## Xong khi
-Không còn lỗi chặn, mọi `HỎI` đã đưa Owner kèm các lựa chọn và cái giá của mỗi cái, **cổng trình** được kiểm.
+Không còn lỗi chặn, mọi `HỎI` đã đưa Owner kèm các lựa chọn và cái giá của mỗi cái, **cổng trình** được kiểm. Cổng xanh cho cả việc → ghi `Bước: 6` vào `progress.md`.

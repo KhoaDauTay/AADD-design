@@ -41,4 +41,5 @@ Vào: brief, email, tin nhắn hay ticket của người yêu cầu. Ra: `.ai/wo
 - Ghi tên, số điện thoại cá nhân của khách mời vào file trừ khi đó là nội dung phải in và người yêu cầu đã gửi.
 
 ## Xong khi
-**Cổng phương án** xanh: brief đủ mục, mọi dòng `danh-sach.csv` có khổ, số lượng, chất liệu, nguồn nội dung; hạn chốt file đã tính.
+Brief đủ mục, mọi dòng `danh-sach.csv` có khổ, số lượng, chất liệu, nguồn nội dung; hạn chốt file đã tính (chưa có thời gian in thì ghi
+`tạm tính`). Tiếp theo là bước 2, `nap-kien-thuc`: nạp thương hiệu và thông số nhà in, rồi mới kiểm **cổng phương án**. Ghi `Bước: 2` vào `progress.md`.

@@ -42,4 +42,4 @@ mục trang, wireframe trong trang `AI · <VIỆC>`, `Duyệt` của Owner.
 - Tự quyết đường dẫn trang thay cho đường dẫn đang chạy quảng cáo hay đã in trên ấn phẩm; hỏi.
 
 ## Xong khi
-`plan.md` có sơ đồ trang, danh mục trang, danh mục khối, wireframe đã duyệt; **cổng thiết kế** xanh.
+`plan.md` có sơ đồ trang, danh mục trang, danh mục khối, wireframe đã duyệt; **cổng thiết kế** xanh. Ghi `Bước: 4` vào `progress.md`.

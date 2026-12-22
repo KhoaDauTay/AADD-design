@@ -1,12 +1,13 @@
 # Nguyên tắc chung của workspace (luôn nạp)
 
 Gói dự án (`projects/<tên>/`) chỉ được thêm luật, không được nới luật ở đây. Mọi ngoại lệ cần Owner đồng ý bằng chữ trong cuộc trò
-chuyện, và agent ghi lại ngoại lệ đó vào `decisions.md` của việc.
+chuyện, và agent ghi lại ngoại lệ đó vào `decisions.md` của việc (đường nhanh: mục `Đã quyết` trong `viec.md`).
 
 **Owner** = designer đang dùng workspace này. Owner duyệt phương án, chốt thiết kế, quyết phạm vi. Người khác (PO, lead, dev) chỉ
 được coi là người quyết khi gói dự án ghi rõ.
 
 ## Cấm
+- Ghi bất cứ gì ra ngoài thư mục workspace, kể cả file tạm và bộ nhớ riêng của công cụ AI. Ngoại lệ và chỗ ghi thay: `.agents/rules/03-persona.md`.
 - Sửa, publish hoặc tách (detach) component trong **thư viện design system** dùng chung. Thư viện chỉ người giữ thư viện thay đổi.
 - Xoá, di chuyển hoặc ghi đè khung, trang, file Figma mà agent không tạo trong việc hiện tại.
 - Ghi vào Figma ngoài trang `AI · <VIỆC>` của file làm việc, hoặc ngoài file nháp do agent tạo cho việc đó.
@@ -28,9 +29,9 @@ chuyện, và agent ghi lại ngoại lệ đó vào `decisions.md` của việc
 - Bất cứ điều gì không đảo ngược được.
 
 ## Quy ước làm việc
-- Một việc = thư mục `.ai/work/<VIỆC>/` + một trang `AI · <VIỆC>` trong file Figma làm việc. Thứ tự bước và cổng kiểm:
+- Một việc = thư mục `.ai/work/<VIỆC>/` + một trang `AI · <VIỆC>` trong file Figma làm việc (hoặc một file nháp). Cách chọn đường làm:
   `.agents/rules/02-quy-trinh.md`.
-- Agent chỉ ghi vào `.ai/`, `source_output/`, `source_input/research/` (ghi chép đã ẩn danh), `source_input/tai-nguyen/` (nguyên liệu đã kiểm) và trang/file Figma của việc. Các file cấu hình agent (`.agents/`, `.claude/`, `.gemini/`, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`) thuộc về Owner: đề xuất, không sửa. Bản gốc của luật và skill nằm ở `.agents/`; `.claude/` chỉ là bản chép tự động cho Claude.
+- Agent chỉ ghi vào `.ai/`, `source_output/`, `source_input/research/` (ghi chép đã ẩn danh), `source_input/tai-nguyen/` (nguyên liệu đã kiểm), hai file `nen-tang.md` và `nha-in.md` của gói dự án (chỉ thêm điều Owner vừa nói hoặc vừa kiểm được, có ngày) và trang/file Figma của việc. File khác trong `projects/` → HỎI. Các file cấu hình agent (`.agents/`, `.claude/`, `.gemini/`, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`) thuộc về Owner: đề xuất, không sửa. Bản gốc của luật và skill nằm ở `.agents/`; `.claude/` chỉ là bản chép tự động cho Claude.
 - Sản phẩm giao (`source_output/<VIỆC>/`) **không chứa ngữ cảnh AI**: không đường dẫn workspace, không ghi chú của agent.
 - `source_input/` chỉ để đọc. Ngoại lệ duy nhất: agent được lưu **bản ghi chép nghiên cứu đã ẩn danh** vào
   `source_input/research/<VIỆC>/` (cách làm trong skill `nghien-cuu-ux`); không sửa ghi chép đã có ở đó.

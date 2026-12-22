@@ -18,11 +18,13 @@ _cho-xoa/
 # Nội dung dự án và việc đang làm ở lại trên máy; repo chỉ giữ bộ khung (bỏ dòng nào nếu muốn chia sẻ)
 /.ai/work/*
 !/.ai/work/_template/
+!/.ai/work/_mau-nhanh/
 /.ai/intake/*
 !/.ai/intake/README.md
 /.ai/archive/*
 !/.ai/archive/README.md
 /.ai/log/
+/.ai/ket-noi.md
 /.ai/knowledge/*
 !/.ai/knowledge/README.md
 !/.ai/knowledge/index.md

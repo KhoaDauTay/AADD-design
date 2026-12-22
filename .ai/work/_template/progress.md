@@ -5,7 +5,7 @@
 - Đang ở:
 - Bước tiếp theo:
 
-`Bước` là số 1–9 theo `.claude/rules/02-quy-trinh.md`. Dòng duyệt do Owner cho phép, agent ghi sau khi Owner nói trong chat:
+`Bước` là số 1–9 theo `.agents/quy-trinh/day-du.md`. Dòng duyệt do Owner cho phép, agent ghi sau khi Owner nói trong chat:
 `- Chốt thiết kế: Owner, YYYY-MM-DD`, `- Miễn cổng <tên>: Owner, YYYY-MM-DD`, `- Vòng thêm: Owner, YYYY-MM-DD`,
 `- Bước 8: bỏ qua, Owner, YYYY-MM-DD`.
 

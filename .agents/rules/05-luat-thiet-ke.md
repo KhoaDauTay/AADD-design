@@ -1,5 +1,8 @@
 # Luật nghề thiết kế
 
+**Đường nhanh** theo mọi luật dưới đây, trừ ba điểm: chỗ nào bảo ghi vào `plan.md` hay `decisions.md` thì ghi vào `viec.md`; trạng thái chỉ
+vẽ những cái khối đó cần để dùng được (ví dụ form: lỗi và gửi xong); website chỉ cần hai khổ và phần phải có trong skill `khoi-web`.
+
 ## Design system
 - Dùng component, variant và biến (màu, chữ, khoảng cách, bo góc, đổ bóng) của thư viện đã publish. Không tô màu hay đặt cỡ chữ bằng
   giá trị rời khi thư viện có biến tương ứng.
@@ -64,7 +67,7 @@
 - **Một hệ thống, nhiều khổ**: ấn phẩm trong cùng lô dùng chung key visual, lưới, thứ bậc chữ; chuyển khổ là sắp lại bố cục, không phải
   co giãn méo. Khổ dọc/ngang/vuông mỗi loại có một khung mẫu, các ấn phẩm khác dựng từ khung mẫu đó (component cục bộ trong file làm việc).
 
-## Website (chỉ thiết kế trong Figma)
+## Website (chỉ thiết kế trong Figma; đường đầy đủ)
 - Vẽ đủ ba khổ: máy tính (1440), máy tính bảng (768–834), điện thoại (375–390), hoặc theo gói dự án. Mỗi trang có đủ ba khổ trước khi
   trình.
 - Dựng trang từ **các khối (section) dùng lại**: hero, tính năng, bảng giá, lời chứng thực, câu hỏi thường gặp, kêu gọi hành động, chân

@@ -30,7 +30,9 @@ Vào: một mã việc, hoặc brief dán vào chat. Ra: `.ai/work/<VIỆC>/task
    - `chưa có nguồn`: không tìm thấy. Nói đúng như thế, đừng đoán.
 6. `lệch` và `chưa có nguồn` → thành câu hỏi trong mục `Câu hỏi mở`, hỏi Owner một lượt, mỗi câu kèm đề xuất. Khi Owner trả lời: nguồn
    ghi `Owner, <ngày>`, cột `Đối chiếu` đổi thành `khớp`, đánh dấu `[x]`.
-7. Đặt `Loại` (`đầy đủ` / `nhỏ` / `lỗi` / `nghiên cứu`) theo `.agents/rules/02-quy-trinh.md`. Hỏi Owner file Figma làm việc nếu gói dự
+7. Đặt `Loại` (`đầy đủ` / `nhỏ` / `lỗi` / `ấn phẩm` / `website` / `đào tạo` / `nghiên cứu` / `đồng bộ`) theo `.agents/quy-trinh/day-du.md`,
+   điền `Người yêu cầu` và `Hạn`. Việc là ấn phẩm in hay sự kiện → chuyển sang skill `brief-an-pham` (nó làm thay bước này). Việc là dữ
+   liệu lệch giữa các nền tảng → chuyển sang skill `dong-bo-du-lieu`. Hỏi Owner file Figma làm việc nếu gói dự
    án chưa ghi, điền `File Figma`.
 8. Tracker có cập nhật mới hơn bản đã lấy → lấy lại trước khi làm tiếp.
 
@@ -40,4 +42,4 @@ Vào: một mã việc, hoặc brief dán vào chat. Ra: `.ai/work/<VIỆC>/task
 - Lưu thông tin cá nhân của khách hàng hay người dùng.
 
 ## Xong khi
-Mọi tiêu chí có nguồn và `khớp`, `Loại` đã đặt, `File Figma` đã có (trừ việc `nghiên cứu`).
+Mọi tiêu chí có nguồn và `khớp`, `Loại` đã đặt, `File Figma` đã có (trừ việc `nghiên cứu`). Ghi `Bước` trong `progress.md`: `nhỏ`, `lỗi` → 4; `đào tạo`, `đầy đủ`, `website` → 2.

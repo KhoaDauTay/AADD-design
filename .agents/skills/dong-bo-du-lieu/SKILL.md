@@ -10,17 +10,19 @@ argument-hint: '<MÃ VIỆC> [tên các nền tảng]'
 cảnh giữa chừng, bấm lưu nhưng nền tảng không lưu, bỏ sót trang thứ hai của danh sách, bị giới hạn số lần thao tác, hoặc báo theo trí nhớ
 thay vì kiểm lại. Skill này chống từng nguyên nhân đó bằng ba luật:
 
-1. **Mọi thứ nằm trong sổ, không nằm trong trí nhớ.** Mỗi mục một dòng trong `doi-chieu.csv`. Phiên mới tiếp tục từ sổ.
-2. **Sửa xong phải mở lại đọc.** Một mục chỉ được ghi `khớp` khi đã tải lại trang (hoặc gọi lại connector) trên **cả ba** nền tảng và
+1. **Mọi thứ nằm trong sổ, không nằm trong trí nhớ.** Mỗi mục × mỗi trường một dòng trong `doi-chieu.csv`. Phiên mới tiếp tục từ sổ.
+2. **Sửa xong phải mở lại đọc.** Một mục chỉ được ghi `khớp` khi đã tải lại trang (hoặc gọi lại connector) trên **mọi** nền tảng và
    đọc thấy giá trị đúng.
-3. **Báo cáo đếm từ sổ.** Con số "đã xong / còn sót" lấy bằng cách đếm dòng trong sổ, không bao giờ ước lượng.
+3. **Báo cáo đếm từ sổ.** Con số "đã xong / còn sót" lấy bằng cách đếm **mã mục** trong sổ (cách đếm ở mục 5), không bao giờ ước lượng.
 
 ## Vào → ra
 Vào: danh sách mục cần đồng bộ (hoặc cách liệt kê chúng trên từng nền tảng), tên các nền tảng, nguồn đúng. Ra:
 `.ai/work/<VIỆC>/doi-chieu.csv`, báo cáo trong `progress.md`, danh sách mục còn sót kèm lý do.
 
 ## 0. Chuẩn bị (hỏi Owner một lượt)
-- Ba nền tảng là gì, mở bằng gì: connector, hay trình duyệt (trình duyệt tích hợp của agent, Claude in Chrome, Gemini trong Chrome, chế
+- Mở việc: chưa có `.ai/work/<VIỆC>/` thì chép bốn file mẫu và `doi-chieu.csv` từ `.ai/work/_template/`. Trong `task.md` đặt
+  `Loại: đồng bộ`, ghi mục tiêu, người yêu cầu, hạn; phần Figma, `KB` và creative brief ghi `không áp dụng`. `plan.md` để nguyên mẫu.
+- Các nền tảng là gì, mở bằng gì: connector, hay trình duyệt (trình duyệt tích hợp của agent, Claude in Chrome, Gemini trong Chrome, chế
   độ agent của ChatGPT…). Ghi vào `projects/<tên>/nen-tang.md`.
 - **Nguồn đúng** là nền tảng nào, hay một file gốc (bảng tính)? Trường nào lấy từ đâu? Không có nguồn đúng thì không sửa được — chỉ báo lệch.
 - Các trường cần so (tên, giá, mô tả, ảnh, link, danh mục, trạng thái…), và thế nào là "khớp" (khớp từng ký tự, hay bỏ qua khoảng trắng,
@@ -29,8 +31,11 @@ Vào: danh sách mục cần đồng bộ (hoặc cách liệt kê chúng trên 
 
 ## Với trang quản trị trên trình duyệt (Trello, Shopify, Notion, Airtable, WordPress, sàn TMĐT…)
 **Chọn đường đi trước**, theo thứ tự này, và ghi đường đã chọn vào `nen-tang.md`:
-1. **Connector chính thức**, nếu có và cấp được quyền hẹp. Shopify có connector cho Claude, ChatGPT, Gemini và vài công cụ khác; Trello có
-   Trello MCP. Kiểm lại lúc dùng: gói tài khoản, quyền đọc/ghi.
+1. **Connector chính thức**, nếu có và cấp được quyền hẹp. Đang nối được gì: `.ai/ket-noi.md`, chưa có thì chạy skill `ket-noi`.
+   - **Shopify**: sửa được sản phẩm, ảnh, bộ sưu tập, tồn kho, giao diện. Mặc định chỉ đọc; kiểm kê bằng quyền đọc, xin quyền ghi sau khi
+     Owner duyệt phạm vi. Sửa số lượng lớn **có thể dừng giữa chừng**, nên vẫn làm lô 10–20 và đọc lại từng lô.
+   - **Trello**: thẻ, danh sách, checklist, nhãn. Bình luận, file đính kèm, trường tuỳ chỉnh chưa có (theo trang chính thức, bản 30/9/2026)
+     → đọc bằng trình duyệt. Mỗi kết nối một workspace.
 2. **File CSV**, khi nhiều mục cùng sửa vài cột và nền tảng nhập lại được.
 3. **Trình duyệt**, cho phần hai đường trên không làm được, và để nhìn lại kết quả.
 
@@ -39,8 +44,8 @@ Cách làm để không sót:
 - **Đọc bằng file xuất trước, bằng mắt sau.** Nếu nền tảng có chức năng xuất dữ liệu (CSV, JSON, Excel — ví dụ trang sản phẩm của
   cửa hàng, menu xuất của bảng công việc), nhờ Owner xuất rồi thả vào `source_input/tai-nguyen/hop-nhan/`. So sánh trên file chính xác
   hơn và không sót trang thứ hai. Chỉ đọc qua giao diện khi không xuất được.
-- **Giữ giá trị cũ trước khi sửa.** Xuất một bản đầy đủ, ghi tên file vào `progress.md`; đồng thời ghi giá trị cũ của từng trường sẽ sửa
-  vào `doi-chieu.csv` để sửa tay lại được. **File xuất không chắc là bản sao lưu**: Trello không nhập lại được CSV/JSON để dựng lại
+- **Giữ giá trị cũ trước khi sửa.** Xuất một bản đầy đủ, ghi tên file vào `progress.md`; các cột `gia_tri_cu_…` trong
+  `doi-chieu.csv` giữ giá trị đọc được lúc kiểm kê, **không ghi đè sau khi sửa**, để sửa tay lại được. **File xuất không chắc là bản sao lưu**: Trello không nhập lại được CSV/JSON để dựng lại
   bảng; CSV của Shopify chỉ chứa link ảnh, không chứa ảnh, nên phải giữ file ảnh gốc riêng.
 - **Nhập hàng loạt (import CSV) là con dao hai lưỡi.** Nhanh và ít sót hơn sửa từng mục, nhưng một cột sai là sai cả trăm mục. Chỉ dùng
   khi Owner đồng ý rõ, sau khi đã giữ giá trị cũ, thử trước với 2–3 mục, và biết chắc nền tảng ghi đè hay bỏ qua ô trống.
@@ -62,9 +67,11 @@ Cách làm để không sót:
 ## 1. Kiểm kê (chỉ đọc)
 - Lấy danh sách mục trên **từng** nền tảng, kể cả các trang sau của danh sách, mục bị ẩn, mục nháp. Ghi tổng số mỗi nền tảng; tổng lệch
   nhau → đó cũng là một phát hiện (mục thiếu ở một nơi).
-- Ghi vào `doi-chieu.csv` theo khoá nối: mỗi mục một dòng, giá trị từng trường trên từng nền tảng, nguồn đúng.
-- Đánh dấu `lech` cho từng dòng: `khớp` / `lệch: <trường>` / `thiếu ở <nền tảng>`.
-- Báo Owner: tổng số mục, số lệch theo trường và theo nền tảng, 3–5 ví dụ. **Chưa sửa gì.**
+- Ghi vào `doi-chieu.csv`: **mỗi mục × mỗi trường một dòng**, ghi cả dòng đã khớp. 100 mục so 3 trường là 300 dòng. `khoa` là khoá nối,
+  giống nhau ở mọi dòng của cùng một mục. Mỗi nền tảng một cột `gia_tri_cu_<tên>`: mẫu có A, B, C, đổi tên và thêm bớt cột theo số nền
+  tảng thật. Mục thiếu hẳn ở một nơi: một dòng với `truong` là `(cả mục)`.
+- Đánh dấu `lech` cho từng dòng: `khớp` / `lệch: <nền tảng>` / `thiếu ở <nền tảng>`.
+- Báo Owner: tổng số mục (đếm mã, không đếm dòng), số lệch theo trường và theo nền tảng, 3–5 ví dụ. **Chưa sửa gì.**
 
 ## 2. Duyệt cách sửa
 - Trình Owner bảng "sẽ sửa gì ở đâu": số mục, trường, nền tảng nào bị ghi, giá trị lấy từ đâu.
@@ -74,24 +81,33 @@ Cách làm để không sót:
 
 ## 3. Sửa theo lô
 - Lô nhỏ, 10–20 mục. Sau mỗi lô, ghi sổ ngay (`da_sua_luc`), rồi mới sang lô tiếp. Không giữ kết quả trong đầu để ghi một lần cuối.
-- Mỗi mục: mở đúng trang sửa → sửa đúng trường → bấm lưu → chờ thông báo lưu thành công. Không thấy thông báo → ghi `chưa chắc đã lưu`.
+- Mỗi mục: mở đúng trang sửa → sửa đúng trường → bấm lưu → chờ thông báo lưu thành công. Không thấy thông báo → ghi `chưa chắc đã lưu` vào `ghi_chu`.
 - Gặp đăng nhập hết hạn, giới hạn số thao tác, hộp xác nhận, captcha, lỗi trang: **dừng lô**, ghi lý do vào cột `ghi_chu` của mục đang
   làm, báo Owner. Không đoán, không thử lách.
 - Không xoá mục, không đổi trường ngoài danh sách đã duyệt, không sửa hàng loạt bằng tính năng "áp dụng cho tất cả" khi Owner chưa cho.
 
 ## 4. Kiểm lại (bắt buộc, tách khỏi bước sửa)
-- Sau mỗi lô: **tải lại** trang của từng mục trên cả ba nền tảng (hoặc gọi lại connector), đọc giá trị, so với nguồn đúng.
-- Ghi `kiem_lai`: `khớp <ngày giờ>` hoặc `vẫn lệch: <trường>, <nền tảng>`. Chỉ `khớp` mới được tính là xong.
-- Mục `vẫn lệch` sửa lại tối đa 2 lần nữa; vẫn lệch → `cần người`, ghi lý do có thể (trường bị khoá, đồng bộ tự động ghi đè, quyền…).
+- Sau mỗi lô: **tải lại** trang của từng mục trên mọi nền tảng (hoặc gọi lại connector), đọc giá trị, so với nguồn đúng.
+- Ghi `kiem_lai` cho từng dòng: `khớp <ngày giờ>` hoặc `vẫn lệch: <nền tảng>`. Để trống nghĩa là chưa kiểm lại. Chỉ `khớp` mới được
+  tính là xong.
+- Mục `vẫn lệch` sửa lại tối đa 2 lần nữa; vẫn lệch → `kiem_lai` là `cần người`, ghi vào `ghi_chu` lý do có thể (trường bị khoá, đồng bộ tự động ghi đè, quyền…).
 - Có thể dùng agent khác hay phiên mới để kiểm lại (độc lập với người sửa), chỉ đưa sổ và quyền đọc.
 
 ## 5. Báo cáo
-Đếm từ `doi-chieu.csv` và ghi vào `progress.md`:
+Gom các dòng theo `khoa`. Mỗi mục chỉ vào **một** nhóm, xét từ trên xuống, đúng nhóm nào trước thì dừng:
+1. có dòng `kiem_lai` là `cần người` → **cần người**;
+2. có dòng `kiem_lai` là `vẫn lệch` → **vẫn lệch**;
+3. có dòng `lech` khác `khớp` mà `kiem_lai` còn trống → **chưa xong** (chưa sửa, hoặc sửa rồi chưa kiểm);
+4. mọi dòng `lech` là `khớp` → **khớp từ đầu**;
+5. còn lại → **đã sửa và kiểm lại khớp**.
+
+Năm nhóm cộng lại phải bằng số mã khác nhau trong sổ, và bằng tổng số mục lúc kiểm kê; không bằng thì tìm chỗ sót trước khi báo. Ghi vào
+`progress.md`:
 ```
-Tổng: 100 mục | Khớp từ đầu: 23 | Đã sửa và kiểm lại khớp: 60 | Vẫn lệch: 12 | Cần người: 5 | Chưa làm: 0
+Tổng: 100 mục | Khớp từ đầu: 23 | Đã sửa và kiểm lại khớp: 60 | Vẫn lệch: 12 | Cần người: 5 | Chưa xong: 0
 Còn sót: 17 → danh sách mã + lý do từng mục
 ```
-Không viết "đã đồng bộ xong" khi còn dòng nào khác `khớp`. Gửi Owner danh sách còn sót, nhóm theo lý do, kèm đề xuất cho từng nhóm.
+Không viết "đã đồng bộ xong" khi còn mục nào ở nhóm 1, 2, 3. Gửi Owner danh sách còn sót, nhóm theo lý do, kèm đề xuất cho từng nhóm.
 
 ## 6. Lần sau
 Ghi vào `.ai/memory/MEMORY.md` những bẫy riêng của từng nền tảng gặp được (ví dụ "nền tảng B cần bấm Lưu hai lần", "nền tảng C tự đồng bộ
