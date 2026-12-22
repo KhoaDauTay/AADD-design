@@ -40,7 +40,7 @@ trích, số liệu, kết quả test); không lưu thông tin cá nhân của n
 | `source_input/` | Đầu vào chỉ đọc: `research/` (ghi chép ẩn danh), `references/` (thẻ nguồn), `assets/`, `skill-library/` (skill ngoài đã duyệt, không nạp mặc định) |
 | `source_input/tai-nguyen/` | Nguyên liệu từ nơi khác: `hop-nhan/` (thả file vào), `so-nguon-goc.csv` (không có trong sổ thì không dùng) |
 | `source_output/<VIỆC>/` | Sản phẩm giao cho người, không chứa ngữ cảnh AI |
-| `docs/` | `phuong-phap.md`, `bo-skill-cho-designer.md`, `dung-voi-nhieu-agent.md` |
+| `docs/` | `phuong-phap.md`, `bo-skill-cho-designer.md`, `dung-voi-nhieu-agent.md`, `designer-lam-viec-the-nao.md` |
 
 ## Skill có sẵn (`.agents/skills/<tên>/SKILL.md`)
 Nếu môi trường của bạn không tự nạp skill, mở đúng file `SKILL.md` khi bước đó cần.

@@ -28,14 +28,27 @@ Vào: danh sách mục cần đồng bộ (hoặc cách liệt kê chúng trên 
 - Khoá nối giữa các nền tảng: mã sản phẩm, mã file, slug… (tên hiển thị thường không đủ tin cậy).
 
 ## Với trang quản trị trên trình duyệt (Trello, Shopify, Notion, Airtable, WordPress, sàn TMĐT…)
-Phần lớn các nền tảng này không có connector cho agent, nên agent đọc và sửa bằng trình duyệt như người. Cách làm để không sót:
+**Chọn đường đi trước**, theo thứ tự này, và ghi đường đã chọn vào `nen-tang.md`:
+1. **Connector chính thức**, nếu có và cấp được quyền hẹp. Shopify có connector cho Claude, ChatGPT, Gemini và vài công cụ khác; Trello có
+   Trello MCP. Kiểm lại lúc dùng: gói tài khoản, quyền đọc/ghi.
+2. **File CSV**, khi nhiều mục cùng sửa vài cột và nền tảng nhập lại được.
+3. **Trình duyệt**, cho phần hai đường trên không làm được, và để nhìn lại kết quả.
+
+Cách làm để không sót:
 
 - **Đọc bằng file xuất trước, bằng mắt sau.** Nếu nền tảng có chức năng xuất dữ liệu (CSV, JSON, Excel — ví dụ trang sản phẩm của
   cửa hàng, menu xuất của bảng công việc), nhờ Owner xuất rồi thả vào `source_input/tai-nguyen/hop-nhan/`. So sánh trên file chính xác
   hơn và không sót trang thứ hai. Chỉ đọc qua giao diện khi không xuất được.
-- **Sao lưu trước khi sửa.** Xuất một bản đầy đủ trước khi ghi gì; ghi tên file sao lưu vào `progress.md`. Có sai còn khôi phục được.
+- **Giữ giá trị cũ trước khi sửa.** Xuất một bản đầy đủ, ghi tên file vào `progress.md`; đồng thời ghi giá trị cũ của từng trường sẽ sửa
+  vào `doi-chieu.csv` để sửa tay lại được. **File xuất không chắc là bản sao lưu**: Trello không nhập lại được CSV/JSON để dựng lại
+  bảng; CSV của Shopify chỉ chứa link ảnh, không chứa ảnh, nên phải giữ file ảnh gốc riêng.
 - **Nhập hàng loạt (import CSV) là con dao hai lưỡi.** Nhanh và ít sót hơn sửa từng mục, nhưng một cột sai là sai cả trăm mục. Chỉ dùng
-  khi Owner đồng ý rõ, sau khi đã sao lưu, thử trước với 2–3 mục, và biết chắc nền tảng ghi đè hay bỏ qua ô trống.
+  khi Owner đồng ý rõ, sau khi đã giữ giá trị cũ, thử trước với 2–3 mục, và biết chắc nền tảng ghi đè hay bỏ qua ô trống.
+- **Bẫy CSV Shopify** (khi bật ghi đè sản phẩm trùng handle):
+  - ô để trống sẽ **xoá** giá trị cũ; muốn giữ nguyên thì bỏ hẳn cột đó khỏi file;
+  - nhưng bỏ cột cũng có bẫy: có cột SKU hay cột biến thể mà thiếu cột tên và giá trị Option1 thì biến thể cũ có thể bị xoá;
+  - sửa giá trị Option1/2/3 tạo mã biến thể mới, có thể làm hỏng ứng dụng đang dùng mã cũ → HỎI trước;
+  - không bật ghi đè thì các dòng trùng handle bị bỏ qua: file nhập xong mà không có gì đổi.
 - **Danh sách dài**: bỏ hết bộ lọc, kiểm có phân trang hay cuộn mới tải thêm không, đếm tổng số mục và so với số nền tảng hiển thị.
 - **Lưu thật chưa**: có nền tảng tự lưu khi rời ô (thẻ công việc), có nền tảng phải bấm thanh Lưu (trang sản phẩm). Chờ thông báo đã
   lưu; chuyển trang khi còn thay đổi chưa lưu là mất. Gặp hộp hỏi "rời trang?" → dừng, không bấm bừa.
