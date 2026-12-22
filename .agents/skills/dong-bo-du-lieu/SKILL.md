@@ -27,6 +27,25 @@ Vào: danh sách mục cần đồng bộ (hoặc cách liệt kê chúng trên 
   hoa thường).
 - Khoá nối giữa các nền tảng: mã sản phẩm, mã file, slug… (tên hiển thị thường không đủ tin cậy).
 
+## Với trang quản trị trên trình duyệt (Trello, Shopify, Notion, Airtable, WordPress, sàn TMĐT…)
+Phần lớn các nền tảng này không có connector cho agent, nên agent đọc và sửa bằng trình duyệt như người. Cách làm để không sót:
+
+- **Đọc bằng file xuất trước, bằng mắt sau.** Nếu nền tảng có chức năng xuất dữ liệu (CSV, JSON, Excel — ví dụ trang sản phẩm của
+  cửa hàng, menu xuất của bảng công việc), nhờ Owner xuất rồi thả vào `source_input/tai-nguyen/hop-nhan/`. So sánh trên file chính xác
+  hơn và không sót trang thứ hai. Chỉ đọc qua giao diện khi không xuất được.
+- **Sao lưu trước khi sửa.** Xuất một bản đầy đủ trước khi ghi gì; ghi tên file sao lưu vào `progress.md`. Có sai còn khôi phục được.
+- **Nhập hàng loạt (import CSV) là con dao hai lưỡi.** Nhanh và ít sót hơn sửa từng mục, nhưng một cột sai là sai cả trăm mục. Chỉ dùng
+  khi Owner đồng ý rõ, sau khi đã sao lưu, thử trước với 2–3 mục, và biết chắc nền tảng ghi đè hay bỏ qua ô trống.
+- **Danh sách dài**: bỏ hết bộ lọc, kiểm có phân trang hay cuộn mới tải thêm không, đếm tổng số mục và so với số nền tảng hiển thị.
+- **Lưu thật chưa**: có nền tảng tự lưu khi rời ô (thẻ công việc), có nền tảng phải bấm thanh Lưu (trang sản phẩm). Chờ thông báo đã
+  lưu; chuyển trang khi còn thay đổi chưa lưu là mất. Gặp hộp hỏi "rời trang?" → dừng, không bấm bừa.
+- **Một tab, không đổi cài đặt**: chỉ mở trang danh sách và trang sửa của mục đang làm; không vào phần cài đặt, thanh toán, phân quyền,
+  ứng dụng cài thêm.
+- **Đồng bộ tự động giữa các nền tảng** (app kết nối, tích hợp): nếu nền tảng A tự đẩy sang B, sửa ở B sẽ bị ghi đè. Hỏi Owner chiều
+  đồng bộ trước khi sửa, và sửa ở nền tảng nguồn.
+- Đăng nhập, mã xác thực, captcha: Owner làm. Agent dừng và báo.
+- Ghi những gì học được về từng nền tảng vào `projects/<tên>/nen-tang.md` mục "Bẫy đã biết".
+
 ## 1. Kiểm kê (chỉ đọc)
 - Lấy danh sách mục trên **từng** nền tảng, kể cả các trang sau của danh sách, mục bị ẩn, mục nháp. Ghi tổng số mỗi nền tảng; tổng lệch
   nhau → đó cũng là một phát hiện (mục thiếu ở một nơi).
