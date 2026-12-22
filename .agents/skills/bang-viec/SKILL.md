@@ -23,16 +23,27 @@ Không sửa file, không ghi ra ngoài. Cổng đỏ thì báo, không vá. Có
    | `nhỏ`, `lỗi` | 4–5 | trình |
    | `nhỏ`, `lỗi` | 6 | bàn giao |
    | `nghiên cứu` | mọi bước | đóng |
+   | `ấn phẩm` | 1–2 | phương án |
+   | `ấn phẩm` | 3 | thiết kế |
+   | `ấn phẩm` | 4–6 | trình (bước 6: duyệt từng ấn phẩm) |
+   | `ấn phẩm` | 7 | xuất in |
+   | `ấn phẩm` | 8–9 | đóng |
+   | `website` | như `đầy đủ` | như `đầy đủ` |
+   | `đào tạo` | 1 | Owner duyệt lộ trình |
+   | `đào tạo` | 2–6 | đóng |
+   | `đồng bộ` | mọi bước | đóng (tiến độ: đếm `kiem_lai` trong `doi-chieu.csv`) |
 
    Dòng `Bước` không bắt đầu bằng số (việc không theo mẫu): ghi `không theo mẫu`, không kiểm cổng; tóm tắt một câu từ dòng `Đang ở`.
 3. Kiểm cổng theo danh sách trong `.agents/rules/02-quy-trinh.md`, **từng việc một**, bằng cách đọc file. Giữ lại các điều chưa đạt.
-4. `Câu hỏi mở` chưa đánh dấu, dòng `Duyệt: chờ`, chưa có `Chốt thiết kế`: đó là điều chờ Owner.
+4. Việc có `danh-sach.csv` hoặc `doi-chieu.csv`: đếm số dòng theo `trang_thai` (ví dụ `30: 8 đã duyệt, 12 chờ duyệt, 4 cần sửa, 6 chưa làm`).
+   Việc có `Hạn`: so với hôm nay; còn ít hơn số ngày cần (ấn phẩm: so với `Hạn chốt file`) → đánh dấu `TRỄ` hoặc `SÁT HẠN`.
+5. `Câu hỏi mở` chưa đánh dấu, dòng `Duyệt: chờ`, chưa có `Chốt thiết kế`: đó là điều chờ Owner.
 
 ## Kết quả
 Một bảng, việc kẹt lên đầu:
 
-| Việc | Loại | Bước | Cổng tiếp | Kết quả | Chờ Owner |
-|---|---|---|---|---|---|
+| Việc | Loại | Bước | Hạn | Tiến độ lô | Cổng tiếp | Kết quả | Chờ Owner |
+|---|---|---|---|---|---|---|---|
 
 - Kết quả: `xanh`, hoặc `đỏ:` kèm lý do ngắn nhất.
 - Chờ Owner: câu hỏi mở, duyệt phương án, chốt thiết kế, chuyển khung sang trang chính thức; để trống nếu không có.

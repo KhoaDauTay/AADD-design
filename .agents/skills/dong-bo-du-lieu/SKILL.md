@@ -1,0 +1,72 @@
+---
+name: dong-bo-du-lieu
+description: Đối chiếu và đồng bộ cùng một bộ dữ liệu (tên, giá, mô tả, ảnh, link, trạng thái…) đang nằm lệch nhau trên nhiều nền tảng (ví dụ 3 nền tảng, hàng chục đến hàng trăm mục), làm qua trình duyệt hoặc connector, với sổ đối chiếu, sửa theo lô, mở lại kiểm sau khi sửa và báo cáo đúng phần còn sót. Dùng khi Owner nói "kiểm 100 file bị lệch", "đồng bộ dữ liệu giữa các nền tảng", "sửa cho khớp", "còn sót bao nhiêu cái".
+argument-hint: '<MÃ VIỆC> [tên các nền tảng]'
+---
+
+# dong-bo-du-lieu — đối chiếu và đồng bộ nhiều nền tảng
+
+**Bài học gốc**: nhờ agent sửa 100 mục lệch trên 3 nền tảng, agent báo xong nhưng còn sót 17 mục. Nguyên nhân thường gặp: agent mất ngữ
+cảnh giữa chừng, bấm lưu nhưng nền tảng không lưu, bỏ sót trang thứ hai của danh sách, bị giới hạn số lần thao tác, hoặc báo theo trí nhớ
+thay vì kiểm lại. Skill này chống từng nguyên nhân đó bằng ba luật:
+
+1. **Mọi thứ nằm trong sổ, không nằm trong trí nhớ.** Mỗi mục một dòng trong `doi-chieu.csv`. Phiên mới tiếp tục từ sổ.
+2. **Sửa xong phải mở lại đọc.** Một mục chỉ được ghi `khớp` khi đã tải lại trang (hoặc gọi lại connector) trên **cả ba** nền tảng và
+   đọc thấy giá trị đúng.
+3. **Báo cáo đếm từ sổ.** Con số "đã xong / còn sót" lấy bằng cách đếm dòng trong sổ, không bao giờ ước lượng.
+
+## Vào → ra
+Vào: danh sách mục cần đồng bộ (hoặc cách liệt kê chúng trên từng nền tảng), tên các nền tảng, nguồn đúng. Ra:
+`.ai/work/<VIỆC>/doi-chieu.csv`, báo cáo trong `progress.md`, danh sách mục còn sót kèm lý do.
+
+## 0. Chuẩn bị (hỏi Owner một lượt)
+- Ba nền tảng là gì, mở bằng gì: connector, hay trình duyệt (trình duyệt tích hợp của agent, Claude in Chrome, Gemini trong Chrome, chế
+  độ agent của ChatGPT…). Ghi vào `projects/<tên>/nen-tang.md`.
+- **Nguồn đúng** là nền tảng nào, hay một file gốc (bảng tính)? Trường nào lấy từ đâu? Không có nguồn đúng thì không sửa được — chỉ báo lệch.
+- Các trường cần so (tên, giá, mô tả, ảnh, link, danh mục, trạng thái…), và thế nào là "khớp" (khớp từng ký tự, hay bỏ qua khoảng trắng,
+  hoa thường).
+- Khoá nối giữa các nền tảng: mã sản phẩm, mã file, slug… (tên hiển thị thường không đủ tin cậy).
+
+## 1. Kiểm kê (chỉ đọc)
+- Lấy danh sách mục trên **từng** nền tảng, kể cả các trang sau của danh sách, mục bị ẩn, mục nháp. Ghi tổng số mỗi nền tảng; tổng lệch
+  nhau → đó cũng là một phát hiện (mục thiếu ở một nơi).
+- Ghi vào `doi-chieu.csv` theo khoá nối: mỗi mục một dòng, giá trị từng trường trên từng nền tảng, nguồn đúng.
+- Đánh dấu `lech` cho từng dòng: `khớp` / `lệch: <trường>` / `thiếu ở <nền tảng>`.
+- Báo Owner: tổng số mục, số lệch theo trường và theo nền tảng, 3–5 ví dụ. **Chưa sửa gì.**
+
+## 2. Duyệt cách sửa
+- Trình Owner bảng "sẽ sửa gì ở đâu": số mục, trường, nền tảng nào bị ghi, giá trị lấy từ đâu.
+- Ghi lên nền tảng bên ngoài là việc **HỎI TRƯỚC**: chờ Owner đồng ý. Đồng ý được ghi vào `decisions.md` (phạm vi: những mục nào, trường
+  nào).
+- Sửa thử **2–3 mục** trước, kiểm lại (bước 4), cho Owner xem kết quả. Owner gật mới làm phần còn lại.
+
+## 3. Sửa theo lô
+- Lô nhỏ, 10–20 mục. Sau mỗi lô, ghi sổ ngay (`da_sua_luc`), rồi mới sang lô tiếp. Không giữ kết quả trong đầu để ghi một lần cuối.
+- Mỗi mục: mở đúng trang sửa → sửa đúng trường → bấm lưu → chờ thông báo lưu thành công. Không thấy thông báo → ghi `chưa chắc đã lưu`.
+- Gặp đăng nhập hết hạn, giới hạn số thao tác, hộp xác nhận, captcha, lỗi trang: **dừng lô**, ghi lý do vào cột `ghi_chu` của mục đang
+  làm, báo Owner. Không đoán, không thử lách.
+- Không xoá mục, không đổi trường ngoài danh sách đã duyệt, không sửa hàng loạt bằng tính năng "áp dụng cho tất cả" khi Owner chưa cho.
+
+## 4. Kiểm lại (bắt buộc, tách khỏi bước sửa)
+- Sau mỗi lô: **tải lại** trang của từng mục trên cả ba nền tảng (hoặc gọi lại connector), đọc giá trị, so với nguồn đúng.
+- Ghi `kiem_lai`: `khớp <ngày giờ>` hoặc `vẫn lệch: <trường>, <nền tảng>`. Chỉ `khớp` mới được tính là xong.
+- Mục `vẫn lệch` sửa lại tối đa 2 lần nữa; vẫn lệch → `cần người`, ghi lý do có thể (trường bị khoá, đồng bộ tự động ghi đè, quyền…).
+- Có thể dùng agent khác hay phiên mới để kiểm lại (độc lập với người sửa), chỉ đưa sổ và quyền đọc.
+
+## 5. Báo cáo
+Đếm từ `doi-chieu.csv` và ghi vào `progress.md`:
+```
+Tổng: 100 mục | Khớp từ đầu: 23 | Đã sửa và kiểm lại khớp: 60 | Vẫn lệch: 12 | Cần người: 5 | Chưa làm: 0
+Còn sót: 17 → danh sách mã + lý do từng mục
+```
+Không viết "đã đồng bộ xong" khi còn dòng nào khác `khớp`. Gửi Owner danh sách còn sót, nhóm theo lý do, kèm đề xuất cho từng nhóm.
+
+## 6. Lần sau
+Ghi vào `.ai/memory/MEMORY.md` những bẫy riêng của từng nền tảng gặp được (ví dụ "nền tảng B cần bấm Lưu hai lần", "nền tảng C tự đồng bộ
+lại từ A sau 10 phút") để lần sau làm đúng ngay.
+
+## Không bao giờ
+- Báo con số theo trí nhớ, hay báo "xong" khi chưa kiểm lại.
+- Ghi lên nền tảng ngoài trước khi Owner duyệt phạm vi.
+- Nhập mật khẩu, mã xác thực thay Owner; Owner tự đăng nhập.
+- Lưu mật khẩu, token hay dữ liệu khách hàng vào sổ.

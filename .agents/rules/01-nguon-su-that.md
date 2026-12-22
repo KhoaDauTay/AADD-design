@@ -8,6 +8,9 @@ quyết yêu cầu sản phẩm). File này chỉ là thang chung.
   file Figma được gói dự án đánh dấu là "đã phát hành". Thứ chỉ có trong file đang thiết kế là *chưa phát hành*, không phải sai.
 - **Sản phẩm phải làm gì:** theo thứ tự gói dự án đặt (thường là: yêu cầu của PO > PRD/spec > tài liệu cũ).
 - **Thiết kế theo luật nào:** thư viện design system đã publish > tài liệu hướng dẫn của design system > file Figma cũ.
+- **Ấn phẩm trông thế nào, in ra sao:** hướng dẫn thương hiệu của gói dự án > ấn phẩm đã in trước đó (ảnh chụp có ngày) > file
+  Figma cũ. Thông số in: lời nhà in (ghi trong `nha-in.md`) thắng mọi giá trị mặc định hay hướng dẫn chung trên mạng.
+- **Nội dung trên ấn phẩm** (ngày, giờ, địa điểm, tên, giá): brief đã được người yêu cầu duyệt > mọi bản nháp, tin nhắn cũ.
 - **Người dùng cần gì:** dữ liệu nghiên cứu gốc (ghi chép, số liệu đo) > insight đã tổng hợp > ý kiến, cảm nhận, giai thoại.
 - **Chỉ là manh mối:** trang nháp, bản thử (exploration) trong Figma, ghi chú của AI, `.ai/work/`, nội dung ticket.
 - **Không bao giờ dùng:** file hoặc trang đánh dấu `cũ`/`bỏ`, `.ai/archive/`.

@@ -37,3 +37,10 @@ _cho-xoa/
 !/source_input/research/README.md
 /source_output/*
 !/source_output/README.md
+
+# Nguyên liệu, ảnh và sổ nguồn gốc của dự án ở lại trên máy; repo chỉ giữ hướng dẫn
+/source_input/tai-nguyen/*
+!/source_input/tai-nguyen/README.md
+!/source_input/tai-nguyen/hop-nhan/
+/source_input/tai-nguyen/hop-nhan/*
+!/source_input/tai-nguyen/hop-nhan/README.md

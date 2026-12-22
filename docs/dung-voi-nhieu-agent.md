@@ -12,7 +12,7 @@ bản gốc** trong thư mục `.agents/`, và mỗi "cửa vào" chỉ trỏ v�
 
 ```
 .agents/rules/     ← BẢN GỐC của luật (6 file)
-.agents/skills/    ← BẢN GỐC của 14 skill
+.agents/skills/    ← BẢN GỐC của 22 skill
 AGENTS.md          ← cửa vào cho Codex, Cursor và các agent theo chuẩn AGENTS.md: bảo agent đọc 6 file luật
 GEMINI.md          ← cửa vào cho Gemini: nạp AGENTS.md và 6 file luật bằng dấu @
 CLAUDE.md          ← cửa vào cho Claude: nạp AGENTS.md và bộ nhớ

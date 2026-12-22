@@ -55,6 +55,7 @@ trang chính thức. Agent không bao giờ sửa thư viện design system hay 
 (bạn chốt) → 7 bàn giao cho dev → 8 kiểm bản dựng (tuỳ chọn) → 9 đóng. Chi tiết: `.agents/rules/02-quy-trinh.md`.
 
 #### Loại việc (`Loại`)
+`ấn phẩm` (lô ấn phẩm in, sự kiện) · `website` (thiết kế web trong Figma) · `đào tạo` (tài liệu cho designer mới) ·
 `đầy đủ` (flow hoặc tính năng mới, mọi bước) · `nhỏ` (sửa một màn, chỉ dùng thứ có sẵn; bạn gật trong chat là đủ) · `lỗi` (thiết kế
 lệch spec hay design system, hoặc bản dựng lệch thiết kế) · `nghiên cứu` (chỉ nghiên cứu, không vẽ).
 
@@ -141,12 +142,12 @@ Agent đọc các trường này theo đúng chữ, đừng đổi tên.
 ## 4. Cấu trúc
 
 ```
-.agents/        BẢN GỐC: rules/ (6 file luật) và skills/ (14 skill) (của Owner, agent không tự sửa)
+.agents/        BẢN GỐC: rules/ (6 file luật) và skills/ (22 skill) (của Owner, agent không tự sửa)
 .claude/        bản chép của .agents/ cho Claude, sinh bằng `bash dong-bo-agent.sh` — không sửa tay
 AGENTS.md, CLAUDE.md, GEMINI.md   cửa vào cho từng loại agent, cùng trỏ về .agents/
 .ai/            work/<VIỆC>/, intake/, knowledge/, memory/, archive/   (agent ghi)
 projects/       mỗi dự án một gói (_mau/ để chép)
-source_input/   research/ (ghi chép ẩn danh), references/ (thẻ nguồn), assets/, skill-library/
+source_input/   research/ (ghi chép ẩn danh), references/ (thẻ nguồn), assets/, skill-library/, tai-nguyen/ (nguyên liệu từ nơi khác)
 source_output/  sản phẩm giao theo việc
 docs/           phuong-phap.md, bo-skill-cho-designer.md, dung-voi-nhieu-agent.md
 ```
@@ -164,6 +165,14 @@ Gọi bằng lời ("nhận việc ABC-12") hoặc bằng tên skill.
 | `review-thiet-ke` | 5 | Review độc lập khung Figma, tối đa 3 vòng |
 | `ban-giao` | 7 | Spec cho dev, đủ mười mục bắt buộc |
 | `kiem-ban-dung` | 8 | So bản dựng với thiết kế, sổ lệch |
+| `brief-an-pham` | ấn phẩm 1 | Creative brief, danh sách ấn phẩm (`danh-sach.csv`), tính ngược hạn chốt file |
+| `y-tuong-key-visual` | ấn phẩm 3 | 2–3 hướng key visual trên hai khổ, chọn một, dựng khung mẫu |
+| `trien-khai-an-pham` | ấn phẩm 4 | Dựng từng ấn phẩm đúng khổ, lề tràn, vùng an toàn; cập nhật trạng thái từng dòng |
+| `xuat-file-in` | ấn phẩm 7–8 | Phiếu kiểm trước khi in, xuất file theo nhà in, phiếu gửi, kiểm bản in thử |
+| `cau-truc-website` | website 3 | Sơ đồ trang, danh mục trang, khối dùng lại, wireframe |
+| `tai-lieu-dao-tao` | đào tạo | Lộ trình 30/60/90 ngày, bài học có bài tập thật, thử với một người |
+| `dong-bo-du-lieu` | đồng bộ | Đối chiếu dữ liệu lệch trên nhiều nền tảng, sửa theo lô có duyệt, mở lại kiểm từng mục, báo cáo đếm từ sổ |
+| `nhan-tai-nguyen` | bất kỳ | Nhận ảnh/nguyên liệu từ công cụ khác, kiểm quyền dùng và độ phân giải, ghi sổ nguồn gốc; viết câu lệnh tạo ảnh |
 | `nghien-cuu-ux` | nghiên cứu | Kế hoạch, kịch bản, ẩn danh, tổng hợp insight, báo cáo |
 | `review-tai-lieu` | bất kỳ | Review phương án, báo cáo, spec, đề xuất |
 | `tra-cuu` | bất kỳ | Tra pattern, hướng dẫn nền tảng, WCAG, có nguồn |

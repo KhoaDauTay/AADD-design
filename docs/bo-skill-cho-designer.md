@@ -133,3 +133,35 @@ Nếu team có design engineer dùng Claude Code, các skill này nên nằm ở
 - Anthropic frontend-design: https://github.com/anthropics/skills
 - UI UX Pro Max: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 - Snyk ToxicSkills: https://snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub/
+
+## 7. Bổ sung 22/12/2026: ấn phẩm in, website, đào tạo, nguyên liệu từ nhiều nguồn
+
+Khảo sát thêm cho ba loại việc mới của team và cơ chế lắp nguyên liệu từ công cụ khác. Không cài skill ngoài nào; ý chính đã được viết lại
+thành skill riêng của workspace (tiếng Việt, theo luật của workspace). Thẻ nguồn nằm trong `source_input/references/`.
+
+| Nhu cầu | Skill trong workspace | Tham khảo bên ngoài |
+|---|---|---|
+| Brief và danh sách ấn phẩm | `brief-an-pham` | creative-brief (rampstackco), creative-brief-framework (gtmagents) |
+| Chọn hướng key visual | `y-tuong-key-visual` | — |
+| Dựng nhiều ấn phẩm, chuyển khổ | `trien-khai-an-pham` | Figma Buzz (tạo hàng loạt từ CSV/XLSX) |
+| File in chuẩn, in thử | `xuat-file-in` | print-layout (SkillMedev), print-designer (designteam-app); plugin in của Figma |
+| Cấu trúc website | `cau-truc-website` | site-architecture (coreyhaines31/marketingskills) |
+| Đào tạo designer mới | `tai-lieu-dao-tao` | onboarding-new-hires (claude-skill-registry) |
+| Nguyên liệu từ Gemini, ChatGPT, Drive, Canva… | `nhan-tai-nguyen` | — |
+
+**Điều quan trọng nhất về in ấn**: Figma mặc định chỉ xuất RGB, không có lề tràn, dấu cắt hay hồ sơ màu in; người dùng trên diễn đàn
+Figma vẫn đang yêu cầu tính năng này. Vì vậy mỗi nhà in phải có một mục trong `projects/<tên>/nha-in.md` ghi rõ cách xuất file
+(plugin in, PDF RGB để nhà in tự chuyển, hay chuyển sang InDesign/Illustrator), và luôn in thử trước khi in số lượng lớn.
+
+**Nguyên liệu từ nhiều nguồn**: mọi công cụ (Gemini, ChatGPT, Midjourney, Firefly, Canva, Drive) chỉ cần lưu kết quả vào một chỗ chung,
+`source_input/tai-nguyen/hop-nhan/`. Agent nào cũng nhận được từ đó, kiểm quyền dùng và độ phân giải, ghi sổ nguồn gốc, rồi lắp vào
+Figma. Cách này không phụ thuộc agent hay connector: công cụ nào chưa nối được thì designer tải file về và thả vào hộp nhận.
+
+Nguồn bổ sung:
+- Figma Buzz: https://www.figma.com/buzz/ ; https://help.figma.com/hc/en-us/articles/31271566667543
+- Diễn đàn Figma về xuất file in: https://forum.figma.com/suggest-a-feature-11/pdf-export-options-crop-marks-and-bleeds-7504
+- Adobe — chuẩn bị file in: https://www.adobe.com/express/learn/blog/how-to-prepare-print-ready-files
+- print-layout: https://www.skillsdirectory.com/skills/skillmedev-print-layout
+- site-architecture: https://github.com/coreyhaines31/marketingskills
+- creative-brief: https://skills.sh/rampstackco/claude-skills/creative-brief
+- onboarding-new-hires: https://eliteai.tools/agent-skills/onboarding-new-hires-6

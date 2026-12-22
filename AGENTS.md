@@ -38,6 +38,7 @@ trích, số liệu, kết quả test); không lưu thông tin cá nhân của n
 | `.ai/memory/` | Bài học có ngày. Manh mối, không phải sự thật |
 | `.ai/archive/` | Việc đã xong hoặc bỏ. Không bao giờ dùng làm ngữ cảnh |
 | `source_input/` | Đầu vào chỉ đọc: `research/` (ghi chép ẩn danh), `references/` (thẻ nguồn), `assets/`, `skill-library/` (skill ngoài đã duyệt, không nạp mặc định) |
+| `source_input/tai-nguyen/` | Nguyên liệu từ nơi khác: `hop-nhan/` (thả file vào), `so-nguon-goc.csv` (không có trong sổ thì không dùng) |
 | `source_output/<VIỆC>/` | Sản phẩm giao cho người, không chứa ngữ cảnh AI |
 | `docs/` | `phuong-phap.md`, `bo-skill-cho-designer.md`, `dung-voi-nhieu-agent.md` |
 
@@ -53,6 +54,14 @@ Nếu môi trường của bạn không tự nạp skill, mở đúng file `SKIL
 | `review-thiet-ke` | Bước 5: review độc lập khung Figma |
 | `ban-giao` | Bước 7: spec cho dev |
 | `kiem-ban-dung` | Bước 8: so bản dựng với thiết kế |
+| `brief-an-pham` | Ấn phẩm bước 1: creative brief + danh sách ấn phẩm, tính ngược hạn |
+| `y-tuong-key-visual` | Ấn phẩm bước 3: 2–3 hướng key visual, chọn một, dựng khung mẫu |
+| `trien-khai-an-pham` | Ấn phẩm bước 4: dựng từng ấn phẩm đúng khổ in |
+| `xuat-file-in` | Ấn phẩm bước 7–8: kiểm trước khi in, xuất file, phiếu gửi nhà in, kiểm bản in thử |
+| `cau-truc-website` | Website bước 3: sơ đồ trang, danh mục trang, wireframe |
+| `tai-lieu-dao-tao` | Đào tạo designer mới: lộ trình, bài học, bài tập, thử với một người |
+| `dong-bo-du-lieu` | Đối chiếu và sửa cho khớp dữ liệu trên nhiều nền tảng, kiểm lại từng mục, báo đúng phần còn sót |
+| `nhan-tai-nguyen` | Đưa ảnh/nguyên liệu từ Gemini, ChatGPT, Drive, Canva… vào workspace; viết câu lệnh tạo ảnh |
 | `nghien-cuu-ux` | Việc nghiên cứu người dùng |
 | `review-tai-lieu` | Review phương án, báo cáo, spec |
 | `tra-cuu` | Tra pattern, hướng dẫn nền tảng, WCAG có nguồn |
@@ -65,3 +74,4 @@ Nếu môi trường của bạn không tự nạp skill, mở đúng file `SKIL
 1. Chỉ ghi vào trang `AI · <VIỆC>` của file làm việc ghi trong `task.md`, hoặc vào một file nháp mới. Không sửa thư viện design system,
    không xoá hay ghi đè khung do người khác tạo.
 2. Dùng component và biến của thư viện; không tự vẽ lại thứ thư viện đã có.
+3. Ảnh và nguyên liệu từ nơi khác chỉ được đặt vào thiết kế sau khi qua skill `nhan-tai-nguyen`.
