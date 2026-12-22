@@ -9,18 +9,21 @@ argument-hint: '<cần hình gì> cho <thiết kế nào> [link Figma]'
 Thiết kế nhìn nghèo thường vì ba thứ: hình ghép từ khối đơn giản, mọi thứ nằm cùng một mặt phẳng, và mỗi hình một kiểu. Skill này chữa ba
 thứ đó.
 
-## 1. Hỏi một lần, trước mọi thứ
-Ảnh AI cần designer đồng ý (`.agents/rules/04-muc-tu-chu.md`). Hỏi gọn một câu, kèm đề xuất: "Mình tạo khoảng 8 ảnh AI cho bản nháp nhé? Tốn
-tín dụng AI của Figma." Designer đã xin ảnh AI trong chính yêu cầu này thì không hỏi lại. Không đồng ý → dùng ảnh của team, vector và icon.
+## 1. Dùng ảnh AI thì hỏi một lần
+Icon và hình vẽ vector không cần hỏi, làm luôn. Ảnh AI cần designer đồng ý (`.agents/rules/04-muc-tu-chu.md`). Hỏi gọn một câu, kèm đề xuất: "Mình tạo khoảng 8 ảnh AI cho bản nháp nhé? Tốn
+tín dụng AI của Figma." Số ảnh theo cỡ việc: một khối mở đầu cần 2–3 ảnh. Chưa nối Figma thì mình không tạo ảnh được, hỏi khác đi: "Bạn có ảnh thật
+thì thả vào đây; chưa có thì mình viết câu lệnh để bạn dán vào Gemini hay ChatGPT." Designer đã xin ảnh AI trong chính yêu cầu này thì không hỏi lại. Không đồng ý → dùng ảnh của team, vector và icon.
 
 Có ảnh thật (sản phẩm, quán, người) thì **ảnh thật luôn thắng**. Ảnh AI không được thay cho ảnh sản phẩm trên trang bán thật: khách mua
 theo ảnh, mà món thật không giống ảnh. Dùng cho bản nháp, không khí, nền, chất liệu, và ghi rõ là ảnh AI.
 
+Trong lúc chờ trả lời vẫn đưa **một hình**: phác bố cục có ô ảnh ghi mô tả, đủ để thấy hướng. Chưa vẽ được vào Figma: theo mục 5 của `lam-nhanh`.
+
 ## 2. Một thế giới hình
-Viết ba dòng vào `viec.md` trước khi tạo hình đầu tiên:
+Viết ba dòng vào `viec.md` trước khi tạo hình đầu tiên (chỉ làm icon thì bỏ mục này, sang mục 4):
 - **Nơi chốn**: một chỗ có thật trong đời sống của khách, với vật liệu gọi được tên. "Thềm nhà lát gạch bông", không phải "nền hiện đại".
 - **Ánh sáng và góc máy**: một câu, chép nguyên vào mọi câu lệnh. Đây là thứ làm cả bộ ảnh trông như chụp cùng một buổi.
-- **Màu**: màu của giao diện lấy từ ảnh ra, không chọn riêng.
+- **Màu**: màu của giao diện lấy từ ảnh ra, không chọn riêng. Màu đã chốt hoặc đã có thương hiệu thì ngược lại: giữ màu, chọn ảnh theo màu.
 
 Rồi chia vai cho từng hình. Trang nào cũng cần khác cỡ và khác khoảng cách nhìn:
 
@@ -35,6 +38,7 @@ Rồi chia vai cho từng hình. Trang nào cũng cần khác cỡ và khác kho
 ## 3. Tạo ảnh
 1. Câu lệnh viết bằng tiếng Anh, theo thứ tự: góc máy và loại ảnh → chủ thể và chất liệu → nơi chốn → **chủ thể chiếm bao nhiêu phần khung, nằm
    ở đâu, chỗ nào để trống** → câu ánh sáng chung → "tactile texture, fine film grain" → "No people, no text, no logos".
+   Designer cần có người: đổi thành "one fictional adult, natural hands, no other people, no text, no logos".
 2. Không xin chữ, số, thước, bảng giá trong ảnh: máy vẽ sai. Những thứ đó vẽ bằng lớp thật đè lên.
 3. Không nhắc tên nghệ sĩ, thương hiệu, phim. Không tạo mặt người giống người thật.
 4. Kết nối Figma có công cụ tạo ảnh (`generate_image`): tạo thẳng vào file nháp. Không có thì viết câu lệnh theo `nhan-tai-nguyen` mục C.
@@ -50,7 +54,8 @@ Icon trong một thiết kế là một họ. Chọn **một** hệ rồi giữ 
 | Điều phải chốt | Ví dụ đã dùng được |
 |---|---|
 | Lưới | 48×48, chừa mép 4 |
-| Nét | 2,5, đầu tròn, góc nối tròn; bản hiển thị cỡ 24 thì nét khoảng 1,7 |
+| Nét | 2,5, đầu tròn, góc nối tròn |
+| Cỡ 24 | **bản vẽ riêng** trên lưới 24, nét 1,75, không phải bản 48 thu nhỏ: mỗi icon một vật chính, bỏ chi tiết có khe hở dưới 2 px, dấu riêng còn thấy được. Dấu riêng **không che** chỗ giúp nhận ra vật. Bánh xe, bánh răng: tối đa 4 nan, dừng trước tâm |
 | Dấu riêng | tiệm dép: mảng màu nhấn lệch xuống phải 3–4 px. **Đừng chép lại**: lấy dấu từ vật liệu của việc này, như nét hở kiểu khắc gỗ, góc gấp kiểu giấy, chấm kiểu in lưới |
 | Góc nhìn | tất cả nhìn thẳng, hoặc tất cả nhìn từ trên |
 
@@ -59,7 +64,10 @@ Icon trong một thiết kế là một họ. Chọn **một** hệ rồi giữ 
 - Công cụ tạo vector (`generate_vector_illustration`) hợp với một hình khó hoặc minh hoạ lớn. Tạo từng icon một bằng nó thì dễ lệch nét.
 - Chọn hình theo **đồ vật của ngành**: giỏ nhựa đi chợ thay cho xe đẩy siêu thị. Đừng dùng tên lửa, bóng đèn, bắt tay.
 - Hai người nhìn hai giây mà đoán khác nhau thì phải có chữ đi kèm. Icon là đồ phụ, không thay chữ.
-- Thư viện của team đã có bộ icon thì dùng bộ đó, không vẽ bộ mới.
+- Thư viện của team đã có bộ icon thì dùng bộ đó, không vẽ bộ mới. Chưa mở được thư viện để kiểm thì vẽ tiếp và nói ra.
+- Designer chỉ cho số lượng: tự chọn theo thứ khách của ngành đó cần bấm vào, nói ra để đổi.
+- Chưa vẽ được vào Figma: mỗi icon một file SVG ở cả hai cỡ, và **một bảng xem chung** (cỡ lớn, cỡ 48, cỡ 24 đúng kích thước thật) theo mục 5 của
+  `lam-nhanh`. Nối xong mới làm component.
 
 ```js
 // một icon: mảng màu nằm dưới, nét nằm trên
@@ -78,9 +86,15 @@ const c = figma.createComponentFromNode(figma.createNodeFromSvg(svg)); c.name = 
 - Chế độ hoà `MULTIPLY` làm chữ trông như mực in, nhưng làm chữ tối thêm chìm trong bóng. Đo trước khi giữ.
 
 ## 6. Soát
+**Bộ icon** (xem ở đúng cỡ 24, không phóng to):
+- Nét đều cả bộ, không chạm mép, không có chỗ nào hai nét dính thành một cục.
+- Từng icon ở cỡ 24 còn nhận ra vật gì và còn thấy dấu riêng. Không thì vẽ lại, hoặc đổi sang vật dễ nhận hơn,
+  trước khi báo. Báo "icon này khó đoán" không thay cho vẽ lại.
+
+**Ảnh và ghép chữ:**
 - **Đo tương phản trên điểm ảnh thật**, ở chỗ sáng nhất và chỗ tối nhất dưới chữ: chữ to từ 3:1, chữ thường từ 4,5:1. Nhìn bằng mắt không đủ.
 - Chữ chỉ có một màu chạy qua cả bóng lẫn nắng: thử màu kem hoặc trắng trước, chữ tối hay chìm.
-- Nhãn, nút có che mất món hàng không. Ảnh cùng một món ở các đoạn có khác nhau quá không.
+- Nhãn, nút, ảnh nhỏ đè lên có che mất vật chính không, ở **cả** khổ điện thoại. Ảnh cùng một món ở các đoạn có khác nhau quá không.
 - Che hết chữ đi: còn biết đây là ngành gì không? Không thì phần hình chưa làm được việc.
 
 ## 7. Tiết kiệm lượt gọi Figma

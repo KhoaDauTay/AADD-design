@@ -1,6 +1,6 @@
 # Thông số nhà in
 
-Mỗi nhà in một mục. Agent không bắt đầu ấn phẩm khi thông số của nhà in đó chưa có.
+Mỗi nhà in một mục. Chưa có thông số thì chỉ được phác hướng, chưa dựng bản để in và chưa xuất file in.
 
 ## <Tên nhà in>
 - Liên hệ: <người, kênh> (Owner liên hệ; agent không liên hệ)

@@ -7,7 +7,7 @@ argument-hint: '<MÃ VIỆC hoặc mô tả sự kiện/chiến dịch>'
 # brief-an-pham — creative brief và danh sách ấn phẩm
 
 Một lô ấn phẩm cùng chiến dịch là **một việc**. Brief trả lời "vì sao, cho ai, nói gì"; danh sách trả lời "làm những cái gì, khổ nào,
-bao nhiêu, hạn nào". Thiếu một trong hai thì chưa vẽ.
+bao nhiêu, hạn nào". Thiếu một trong hai thì chưa dựng bản thật; phác hướng để bàn thì được, ghi "phác".
 
 ## Vào → ra
 Vào: brief, email, tin nhắn hay ticket của người yêu cầu. Ra: `.ai/work/<VIỆC>/task.md` (Loại `ấn phẩm`) và
@@ -34,7 +34,11 @@ Vào: brief, email, tin nhắn hay ticket của người yêu cầu. Ra: `.ai/wo
 6. Ước lượng công: ấn phẩm "gốc" (thiết kế mới) tốn nhiều hơn ấn phẩm "chuyển khổ" (dựng lại từ gốc). Đánh dấu ở cột `loai`. Báo
    Owner tổng số gốc và chuyển khổ, để Owner thấy 30 ấn phẩm thật ra là bao nhiêu thiết kế.
 7. Tiêu chí nghiệm thu chung cho cả lô (ví dụ: "mọi ấn phẩm có logo đúng vị trí, QR quét được, chữ đọc được ở khoảng cách xem").
-   Hỏi Owner một lượt mọi `Câu hỏi mở`, mỗi câu kèm đề xuất.
+   Hỏi Owner tối đa **ba câu** mỗi lượt, theo thứ tự: chữ phải in (tính là một câu, xin dán nguyên văn một lần, không đề xuất vì cấm bịa) → ngày cần có hàng → đã có
+   nhà in chưa. Thứ khác để ở `Câu hỏi mở`, hỏi lượt sau. Hạn nói mơ hồ ("tuần sau"): nêu một ngày cụ thể rồi xin xác nhận.
+8. Chưa có thông số nhà in thì soạn sẵn tin nhắn ngắn để Owner gửi họ (tối đa bốn câu hỏi: kịp ngày không, file kiểu gì, lề tràn và màu, giá).
+   Điều Owner chưa xác nhận trong tin nhắn phải để trong ngoặc vuông, như `[ngày cần hàng, đề xuất 30/12]`, và nói một dòng mình đã tự đoán gì (giấy, số mặt), và vẫn phác hướng được với giá trị mặc định (luật thiết kế), ghi "chờ xác nhận".
+   Chưa có gói dự án thì ghi tạm thông số vào `task.md`.
 
 ## Không bao giờ
 - Tự bịa nội dung chữ (ngày giờ, giá, tên diễn giả); để trống và hỏi.

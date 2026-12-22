@@ -26,15 +26,19 @@ Vào: một mã việc, hoặc brief dán vào chat. Ra: `.ai/work/<VIỆC>/task
 5. Tìm nguồn theo thứ tự của `.agents/rules/01-nguon-su-that.md`, rồi xem sản phẩm đang chạy làm gì hôm nay (ảnh chụp có ngày, hoặc
    file Figma đã phát hành). Điền cột `Đối chiếu`:
    - `khớp`: có nguồn nói đúng như vậy. Dẫn nguồn mở được.
+   - Tiêu chí lấy từ luật của workspace (đủ khổ, trạng thái form, tương phản): nguồn là luật đó, `khớp`, không hỏi lại.
    - `lệch`: hai nguồn nói khác nhau. Dẫn cả hai.
    - `chưa có nguồn`: không tìm thấy. Nói đúng như thế, đừng đoán.
-6. `lệch` và `chưa có nguồn` → thành câu hỏi trong mục `Câu hỏi mở`, hỏi Owner một lượt, mỗi câu kèm đề xuất. Khi Owner trả lời: nguồn
+6. `lệch` và `chưa có nguồn` → thành câu hỏi trong mục `Câu hỏi mở`, hỏi Owner tối đa **ba câu chặn việc** mỗi lượt, mỗi câu kèm đề xuất;
+   câu còn lại ghi "hỏi sau" kèm mặc định tạm. Khi Owner trả lời: nguồn
    ghi `Owner, <ngày>`, cột `Đối chiếu` đổi thành `khớp`, đánh dấu `[x]`.
 7. Đặt `Loại` (`đầy đủ` / `nhỏ` / `lỗi` / `ấn phẩm` / `website` / `đào tạo` / `nghiên cứu` / `đồng bộ`) theo `.agents/quy-trinh/day-du.md`,
    điền `Người yêu cầu` và `Hạn`. Việc là ấn phẩm in hay sự kiện → chuyển sang skill `brief-an-pham` (nó làm thay bước này). Việc là dữ
    liệu lệch giữa các nền tảng → chuyển sang skill `dong-bo-du-lieu`. Hỏi Owner file Figma làm việc nếu gói dự
    án chưa ghi, điền `File Figma`.
-8. Tracker có cập nhật mới hơn bản đã lấy → lấy lại trước khi làm tiếp.
+8. Loại `website`: ngay lượt đầu đưa một hình sơ đồ trang dự kiến và khung xám trang chủ, ghi "phác để bàn, chưa duyệt" (chưa nối Figma: mục 5 của
+   `lam-nhanh`). Designer thấy hình mới dễ trả lời câu hỏi.
+9. Tracker có cập nhật mới hơn bản đã lấy → lấy lại trước khi làm tiếp.
 
 ## Không bao giờ
 - Xuất cả dự án hay cả board; chỉ lấy việc đang làm.
@@ -42,4 +46,4 @@ Vào: một mã việc, hoặc brief dán vào chat. Ra: `.ai/work/<VIỆC>/task
 - Lưu thông tin cá nhân của khách hàng hay người dùng.
 
 ## Xong khi
-Mọi tiêu chí có nguồn và `khớp`, `Loại` đã đặt, `File Figma` đã có (trừ việc `nghiên cứu`). Ghi `Bước` trong `progress.md`: `nhỏ`, `lỗi` → 4; `đào tạo`, `đầy đủ`, `website` → 2.
+Mọi tiêu chí có nguồn và `khớp`, `Loại` đã đặt, `File Figma` đã có hoặc ghi `chờ nối` (trừ việc `nghiên cứu`). Ghi `Bước` trong `progress.md`: `nhỏ`, `lỗi` → 4; `đào tạo`, `đầy đủ`, `website` → 2.

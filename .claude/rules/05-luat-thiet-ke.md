@@ -1,7 +1,8 @@
 # Luật nghề thiết kế
 
-**Đường nhanh** theo mọi luật dưới đây, trừ ba điểm: chỗ nào bảo ghi vào `plan.md` hay `decisions.md` thì ghi vào `viec.md`; trạng thái chỉ
-vẽ những cái khối đó cần để dùng được (ví dụ form: lỗi và gửi xong); website chỉ cần hai khổ và phần phải có trong skill `khoi-web`.
+**Đường nhanh** theo mọi luật dưới đây, trừ bốn điểm: chỗ nào bảo ghi vào `plan.md` hay `decisions.md` thì ghi vào `viec.md`; trạng thái chỉ
+vẽ những cái khối đó cần để dùng được (ví dụ form: lỗi và gửi xong); website chỉ cần hai khổ và phần phải có trong skill `khoi-web`; ấn phẩm nháp chưa cần thông số nhà in,
+chỉ cần nhãn "Nháp, chưa phải file in".
 
 ## Design system
 - Dùng component, variant và biến (màu, chữ, khoảng cách, bo góc, đổ bóng) của thư viện đã publish. Không tô màu hay đặt cỡ chữ bằng
@@ -49,8 +50,9 @@ vẽ những cái khối đó cần để dùng được (ví dụ form: lỗi v
   phẩm in là in lại cả lô.
 
 ## Ấn phẩm in và sự kiện
-- **Hỏi nhà in trước khi vẽ**: khổ thành phẩm, lề tràn (bleed), vùng an toàn, hệ màu (CMYK hay họ tự chuyển từ RGB), hồ sơ màu, định
-  dạng file, độ phân giải, chất liệu, thời gian in. Ghi vào `projects/<tên>/nha-in.md`. Không có thông số → không bắt đầu ấn phẩm đó.
+- **Hỏi nhà in trước khi dựng bản để in**: khổ thành phẩm, lề tràn (bleed), vùng an toàn, hệ màu (CMYK hay họ tự chuyển từ RGB), hồ sơ màu, định
+  dạng file, độ phân giải, chất liệu, thời gian in. Ghi vào `projects/<tên>/nha-in.md`. Chưa có thông số → vẫn được phác
+  hướng với giá trị mặc định dưới đây, ghi "chờ xác nhận"; không chốt, không xuất file in.
 - **Giá trị mặc định khi nhà in chưa nói** (chỉ để phác thảo, phải xác nhận lại): lề tràn 3 mm mỗi cạnh (5 mm cho khổ lớn như standee,
   backdrop); vùng an toàn cách mép cắt 3–5 mm (10 mm cho khổ lớn); ảnh 300 dpi ở kích thước in thật (khổ lớn xem từ xa: 100–150 dpi).
 - **Figma không tự làm file in chuẩn**: mặc định chỉ xuất RGB, không có lề tràn và dấu cắt. Vì vậy:

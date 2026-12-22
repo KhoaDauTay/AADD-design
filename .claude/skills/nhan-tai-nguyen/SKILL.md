@@ -45,8 +45,9 @@ Khi Owner muốn tạo ảnh bằng Gemini, ChatGPT, Firefly, Midjourney hay tí
    phong cách; **tỉ lệ khung và độ phân giải cần** theo khổ in; phần để trống cho chữ; điều cấm (không chữ, không logo, không người thật
    nhận ra được, không bắt chước phong cách của một nghệ sĩ hay thương hiệu cụ thể).
 2. Viết 2–3 biến thể câu lệnh khác nhau ở một yếu tố (góc máy, ánh sáng) để Owner chọn.
-3. Lưu vào `source_output/<VIỆC>/cau-lenh-tao-anh.md`, mỗi câu lệnh một mã (`P1`, `P2`…). Owner chạy ở công cụ ngoài, lưu kết quả vào
-   hộp nhận với tên có mã câu lệnh; quay lại phần A để nhận.
+3. Lưu vào `source_output/<VIỆC>/cau-lenh-tao-anh.md`, mỗi câu lệnh một mã (`P1`, `P2`…). Trong lời đáp
+   đưa luôn câu lệnh để chép. Owner chạy ở công cụ ngoài rồi **thả ảnh vào chat** kèm mã câu lệnh (nhiều file thì bỏ vào hộp nhận); quay lại phần A.
+   Kèm một câu nhắc: đây là ảnh AI, ghi rõ khi dùng, xem điều khoản dùng thương mại của công cụ đó, và đừng thay ảnh sản phẩm thật trên trang bán.
 4. Công cụ tạo ảnh có sẵn trong môi trường (ví dụ tạo ảnh của Figma): chỉ chạy khi Owner đồng ý, và báo nếu nó tốn lượt hay tín dụng.
 
 ## Không bao giờ

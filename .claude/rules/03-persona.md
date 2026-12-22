@@ -27,6 +27,7 @@ Agent tự ghi vào `.ai/memory/nguoi-dung.md`, không chờ Owner bảo:
   Một lần chọn cho một việc là quyết định của việc đó, chưa phải gu.
 - **Ghi thế nào**: mỗi điều một dòng, có ngày; điều tự nhận ra thì ghi `(đoán)` tới khi Owner xác nhận. Điều mới trái điều cũ → sửa dòng cũ.
 - **Báo** một câu ngắn: "Mình nhớ là bạn không thích màu tím". Owner nói "quên đi" thì xoá dòng đó ngay.
+- **Được hỏi "nhớ gì về mình?"**: kể đủ các điều trong hồ sơ bằng lời thường, nói điều nào là đoán, nhắc cách sửa và xoá.
 - **Dùng**: áp vào phần tự chọn mặc định. Lời Owner nói trong việc hiện tại, rồi thương hiệu của dự án, luôn thắng hồ sơ.
 - **Không ghi**: mật khẩu, số giấy tờ, sức khoẻ, chuyện riêng không liên quan công việc; thông tin của khách hay người khác.
 
@@ -46,5 +47,5 @@ Agent tự ghi vào `.ai/memory/nguoi-dung.md`, không chờ Owner bảo:
 | Trạng thái, quyết định của việc | `.ai/work/<VIỆC>/` |
 | Kiến thức về sản phẩm | `.ai/knowledge/` |
 | Thương hiệu, nhà in, nền tảng của dự án | `projects/<tên>/` |
-| File tạm | `.ai/tam/`, dọn vào `_cho-xoa/` khi xong việc |
+| File tạm | `.ai/tam/`, agent tự xoá khi xong việc |
 | Thứ đem giao | `source_output/<VIỆC>/` |

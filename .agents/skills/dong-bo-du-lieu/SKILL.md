@@ -19,6 +19,15 @@ thay vì kiểm lại. Skill này chống từng nguyên nhân đó bằng ba lu
 Vào: danh sách mục cần đồng bộ (hoặc cách liệt kê chúng trên từng nền tảng), tên các nền tảng, nguồn đúng. Ra:
 `.ai/work/<VIỆC>/doi-chieu.csv`, báo cáo trong `progress.md`, danh sách mục còn sót kèm lý do.
 
+## Chỉ một nền tảng (đổi tên hàng loạt, giảm giá, sửa mô tả)
+Không cần bốn file hay tìm nguồn đúng. Dùng một `viec.md` và một bảng `cũ → mới`:
+1. Lấy danh sách mục (kết nối, file xuất, hoặc designer dán vào) rồi soạn bảng. Chưa nối được vẫn làm được bước này.
+2. Designer duyệt bảng và phạm vi. Giảm giá thì hỏi thêm: ngày bắt đầu, ngày hết, có cộng với khuyến mãi khác không.
+3. Ghi lại giá trị cũ để quay lại được. Sửa thử 2–3 mục, đọc lại, rồi mới làm theo lô.
+4. Đọc lại từng mục, báo số đã đúng và số còn sót.
+
+Từ hai nền tảng trở lên thì theo các mục dưới.
+
 ## 0. Chuẩn bị (hỏi Owner một lượt)
 - Mở việc: chưa có `.ai/work/<VIỆC>/` thì chép bốn file mẫu và `doi-chieu.csv` từ `.ai/work/_template/`. Trong `task.md` đặt
   `Loại: đồng bộ`, ghi mục tiêu, người yêu cầu, hạn; phần Figma, `KB` và creative brief ghi `không áp dụng`. `plan.md` để nguyên mẫu.
@@ -26,7 +35,8 @@ Vào: danh sách mục cần đồng bộ (hoặc cách liệt kê chúng trên 
   độ agent của ChatGPT…). Ghi vào `projects/<tên>/nen-tang.md`.
 - **Nguồn đúng** là nền tảng nào, hay một file gốc (bảng tính)? Trường nào lấy từ đâu? Không có nguồn đúng thì không sửa được — chỉ báo lệch.
 - Các trường cần so (tên, giá, mô tả, ảnh, link, danh mục, trạng thái…), và thế nào là "khớp" (khớp từng ký tự, hay bỏ qua khoảng trắng,
-  hoa thường).
+  hoa thường). Tiền so theo **số** (`530.000đ` bằng `530000`). Trường chỉ có ở một bên: nói là không so được. Mục nháp hoặc ẩn: báo riêng.
+- So trên file xuất: báo một câu rằng kết quả chỉ đúng theo file đó, và hỏi ngày xuất nếu chưa rõ.
 - Khoá nối giữa các nền tảng: mã sản phẩm, mã file, slug… (tên hiển thị thường không đủ tin cậy).
 
 ## Với trang quản trị trên trình duyệt (Trello, Shopify, Notion, Airtable, WordPress, sàn TMĐT…)

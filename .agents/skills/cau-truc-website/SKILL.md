@@ -15,8 +15,8 @@ mục trang, wireframe trong trang `AI · <VIỆC>`, `Duyệt` của Owner.
 ## Các bước
 1. **Mục tiêu và người xem**: site để làm gì (giới thiệu, thu khách hàng tiềm năng, tuyển dụng, sự kiện…); ai xem, đến từ đâu (quảng
    cáo, tìm kiếm, link trong email); **một** hành động chính muốn người xem làm. Ghi vào `plan.md`.
-2. **Có sẵn chưa**: site cũ có trang nào giữ lại, link cũ nào phải giữ (để không gãy link quảng cáo đang chạy); 4 website mới có dùng
-   chung khối hay chung khung không — nếu có, thiết kế bộ khối dùng chung trước, rồi mới tới từng site.
+2. **Có sẵn chưa**: site cũ có trang nào giữ lại, link cũ nào phải giữ (để không gãy link quảng cáo đang chạy); có nhiều website cùng
+   đợt thì chúng có dùng chung khối hay chung khung không — nếu có, thiết kế bộ khối dùng chung trước, rồi mới tới từng site.
 3. **Sơ đồ trang** (dạng cây, có đường dẫn dự kiến):
    ```
    Trang chủ (/)
@@ -33,7 +33,8 @@ mục trang, wireframe trong trang `AI · <VIỆC>`, `Duyệt` của Owner.
    động, form, chân trang… Mỗi khối ghi trang nào dùng. Khối dùng ≥ 2 lần → component.
 6. **Điều hướng**: menu chính (tối đa 5–7 mục), menu trên điện thoại, chân trang, nút hành động chính luôn thấy ở đâu.
 7. **Wireframe mức thấp** trong Figma: hộp xám, chữ thật cho tiêu đề và nút, đúng thứ tự khối; khổ máy tính và điện thoại cho trang chủ
-   và một trang mẫu mỗi loại. Chưa màu, chưa ảnh.
+   và một trang mẫu mỗi loại. Chưa màu, chưa ảnh. Chưa nối Figma thì vẽ sơ đồ trang và khung xám trang
+   chủ thành bản xem tạm theo mục 5 của `lam-nhanh`; duyệt cấu trúc trên hình đó được.
 8. Thách thức một lần: người xem đến từ quảng cáo có thấy ngay điều họ tìm không? hành động chính có ở màn hình đầu tiên không?
 9. Trình Owner: sơ đồ trang, danh mục trang, link wireframe, các câu hỏi về nội dung. Owner duyệt → `Duyệt: Owner, <ngày>`.
 

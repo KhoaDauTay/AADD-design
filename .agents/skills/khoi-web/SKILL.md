@@ -17,13 +17,16 @@ Drafts. Đang có thư viện của team thì dùng component và biến của t
 | Khối | Phải có |
 |---|---|
 | Đầu trang | logo, 3–5 đường dẫn, một nút chính; điện thoại: nút menu |
-| Mở đầu | một câu chính, một câu phụ, một nút chính, một hình lớn |
+| Mở đầu | một câu chính, một câu phụ, một nút chính, một hình lớn. Có đặt bàn, đăng ký: mặc định chỉ một nút; đặt ô chọn ngay trong khối thì vẽ cả lỗi và gửi xong |
 | Sản phẩm, thực đơn | tiêu đề, 3–6 thẻ cùng cỡ: hình, tên, mô tả một dòng, giá |
-| Bảng giá | 2–3 gói, gói nên chọn nổi hơn, giá, quyền lợi, nút từng gói |
+| Bảng giá | 2–3 gói, gói nên chọn nổi hơn, giá (chưa có thì `[CẦN NỘI DUNG]`), quyền lợi, nút từng gói |
 | Khách nói gì | 2–3 ô `[LỜI KHÁCH]`, `[TÊN, VAI TRÒ]`; không viết lời khen giả |
 | Hỏi đáp | 4–6 câu khách thật sự hay hỏi, một câu mở sẵn, lối liên hệ |
 | Liên hệ, đăng ký | ít ô nhất có thể, có nhãn; vẽ cả trạng thái lỗi và gửi xong |
 | Chân trang | logo, nhóm đường dẫn, địa chỉ, giờ mở cửa, liên hệ, bản quyền |
+
+Web sắp lên sóng mà chưa có lời khách hay giá thật: đề xuất **ẩn khối đó**, soạn sẵn tin nhắn xin lời khách kèm xin phép đăng. Không để ô trống lên trang
+thật.
 
 ## 3. Chọn hướng trước khi vẽ
 Ghi vào `viec.md` ba dòng: màu (lấy từ chính ngành đó), phông (có đủ dấu tiếng Việt, ví dụ Be Vietnam Pro), và **một điểm nhấn** khiến khối
@@ -47,6 +50,6 @@ không; còn `[CẦN NỘI DUNG]` nào. Sai thì sửa trong một lệnh nữa 
 Link tới đúng khung, một dòng đã tự chọn gì, danh sách nội dung còn thiếu, một câu hỏi. Cập nhật `viec.md`.
 
 ## Khi không ghi được vào Figma
-- Hết lượt gọi: nói rõ, đề xuất chờ sang tháng, dùng tài khoản có ghế Full, hoặc nhận bản SVG để kéo vào Figma (chữ có thể thành nét vẽ).
-- Chưa kết nối: chạy skill `ket-noi`. Trong lúc chờ vẫn viết sẵn nội dung và hướng vào `viec.md`.
+- Hết lượt gọi: nói rõ, đề xuất chờ sang tháng, dùng tài khoản có ghế Full, và vẫn đưa bản xem tạm.
+- Chưa kết nối: vẽ **bản xem tạm** theo mục 5 của `lam-nhanh` ngay trong lượt này, kèm một câu cách nối theo `ket-noi`.
 - Lỗi giữa chừng: mở file xem đã có khung chưa rồi mới chạy lại, để không ra hai bản.

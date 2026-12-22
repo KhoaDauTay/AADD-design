@@ -95,7 +95,7 @@ lại đã được Owner nhận là `cần người`.
 Không có script; agent đọc file của việc và liệt kê từng điều chưa đạt. Cổng đỏ thì sửa nguyên nhân hoặc hỏi Owner; **không bao giờ
 sửa file chỉ để qua cổng**.
 
-- **Cổng phương án**: mọi tiêu chí trong `task.md` có nguồn và `Đối chiếu` là `khớp`; mọi `Câu hỏi mở` đã đánh dấu `[x]`; `Loại` và
+- **Cổng phương án**: mọi tiêu chí trong `task.md` có nguồn và `Đối chiếu` là `khớp`; mọi `Câu hỏi mở` đã đánh dấu `[x]` (câu ghi "hỏi sau" có mặc định tạm thì không chặn, trừ câu đổi phạm vi); `Loại` và
   `Hạn` đã điền; dòng `KB` đã điền (`đầy đủ`, `website`). Thêm cho `ấn phẩm`: `danh-sach.csv` có đủ khổ, số lượng, chất liệu cho mọi
   dòng; thông số nhà in đã có (gói dự án hoặc hỏi được); `Hạn` đã trừ thời gian nhà in cần.
 - **Cổng thiết kế**: `plan.md` có `Duyệt: Owner, <ngày>` (`nhỏ`: trong `task.md`; `lỗi`: không cần); `task.md` có `File Figma` và

@@ -43,7 +43,12 @@ Không sửa file, không ghi ra ngoài. Cổng đỏ thì báo, không vá. Có
 5. `Câu hỏi mở` chưa đánh dấu, dòng `Duyệt: chờ`, chưa có `Chốt thiết kế`: đó là điều chờ Owner.
 
 ## Kết quả
-Một bảng, việc kẹt lên đầu:
+Một bảng, việc kẹt lên đầu. Chỉ có việc đường nhanh (`viec.md`) thì dùng bảng ngắn, không có chữ "cổng":
+
+| Việc | Đang ở đâu | Cần bạn |
+|---|---|---|
+
+Có việc đường đầy đủ thì dùng bảng này:
 
 | Việc | Loại | Bước | Hạn | Tiến độ lô | Cổng tiếp | Kết quả | Chờ Owner |
 |---|---|---|---|---|---|---|---|

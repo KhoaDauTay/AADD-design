@@ -15,7 +15,8 @@ chỉ có một việc đang dở thì dùng luôn, có nhiều thì chạy skil
 ## Các bước
 1. Kiểm `.ai/work/<VIỆC>/` có tồn tại. Không có → xem `.ai/archive/` có thư mục tên đó không (chỉ xem tên): có thì hỏi Owner mở
    lại không; không có thì nói vậy và hỏi có làm mới không.
-   Việc có `viec.md` (đường nhanh): đọc file đó, báo trong ba dòng, bỏ qua các bước dưới.
+   Việc có `viec.md` (đường nhanh): đọc file đó, báo trong ba dòng, bỏ qua bước 2–4 và khung báo cáo, rồi sang mục "Rồi làm tiếp".
+   Bước tiếp cần Figma mà chưa nối: đưa bản xem tạm theo mục 5 của `lam-nhanh`.
 2. Đọc theo thứ tự, chỉ những file này:
    - `progress.md`: dòng `Bước`, `Đang ở`, `Bước tiếp theo`, `Vòng review`, mục `Đã thử mà hỏng`, sổ phát hiện gần nhất;
    - `task.md`: `Loại`, `Duyệt`, `File Figma`, `Trang AI`, các tiêu chí, `Câu hỏi mở` chưa đánh dấu;
