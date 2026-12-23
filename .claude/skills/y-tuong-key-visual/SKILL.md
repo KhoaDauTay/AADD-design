@@ -20,7 +20,7 @@ Vào: `task.md` đã qua cổng phương án, `thuong-hieu.md`. Ra: phác thảo
    - Yếu tố hệ thống: hình chủ đạo, cách dùng màu thương hiệu, cặp chữ, lưới, cách đặt logo và thông tin.
    - Vì sao hợp brief; rủi ro (khó chuyển khổ ngang, tốn mực, phụ thuộc ảnh chưa có…).
    - Cái gì cần mua hay chụp thêm (ảnh, minh hoạ).
-3. Phác mỗi hướng lên hai khổ đã chọn trong Figma, mức "đủ để chọn": bố cục, màu, chữ thật cho tiêu đề; chưa cần chi tiết. Đặt tên khung
+3. Phác mỗi hướng lên hai khổ đã chọn, ngoài Figma theo `lam-nhanh` mục 5 (chọn xong mới dựng khung mẫu trong Figma), mức "đủ để chọn": bố cục, màu, chữ thật cho tiêu đề; chưa cần chi tiết. Đặt tên khung
    `Hướng A / Poster A2`, `Hướng A / Thẻ tên`.
 4. Kiểm nhanh mỗi hướng với ba câu: đọc được thông điệp chính trong 3 giây không? còn đúng thương hiệu không? chuyển sang khổ ngang và
    khổ rất nhỏ có giữ được không?

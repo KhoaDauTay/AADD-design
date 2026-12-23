@@ -48,4 +48,4 @@ Agent tự ghi vào `.ai/memory/nguoi-dung.md`, không chờ Owner bảo:
 | Kiến thức về sản phẩm | `.ai/knowledge/` |
 | Thương hiệu, nhà in, nền tảng của dự án | `projects/<tên>/` |
 | File tạm | `.ai/tam/`, agent tự xoá khi xong việc |
-| Thứ đem giao | `source_output/<VIỆC>/` |
+| Thứ đem giao, mọi file designer sẽ mở | `source_output/<VIỆC>/`, không phải `Claude outputs/` hay chỗ lưu mặc định của app |

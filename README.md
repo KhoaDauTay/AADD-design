@@ -51,14 +51,14 @@ README chỉ trỏ đường; định nghĩa nằm ở một chỗ duy nhất đ
 ## 3. Cấu trúc
 
 ```
-.agents/        BẢN GỐC: rules/ (6 file luật), skills/ (28 skill), quy-trinh/ (đường đầy đủ) (của Owner, agent không tự sửa)
+.agents/        BẢN GỐC: rules/ (6 file luật), skills/ (30 skill), quy-trinh/ (đường đầy đủ) (của Owner, agent không tự sửa)
 .claude/        bản chép của .agents/ cho Claude, sinh bằng `cap-nhat-claude.bat` — không sửa tay
 AGENTS.md, CLAUDE.md, GEMINI.md   cửa vào cho từng loại agent, cùng trỏ về .agents/
 .ai/            work/<VIỆC>/, intake/, knowledge/, memory/, archive/   (agent ghi)
 projects/       mỗi dự án một gói (_mau/ để chép)
 source_input/   research/ (ghi chép ẩn danh), references/ (thẻ nguồn), assets/, skill-library/, tai-nguyen/ (nguyên liệu từ nơi khác)
 source_output/  sản phẩm giao theo việc
-docs/           ket-noi.md, cong-cu-figma.md, phuong-phap.md, dung-voi-nhieu-agent.md, bo-skill-cho-designer.md,
+docs/           ket-noi.md, cong-cu-figma.md, phuong-phap.md, dung-voi-nhieu-agent.md, gemini-ve-anh.md, bo-skill-cho-designer.md,
                 designer-lam-viec-the-nao.md
 ```
 
@@ -87,6 +87,8 @@ Gọi bằng lời ("nhận việc ABC-12") hoặc bằng tên skill.
 | `tai-lieu-dao-tao` | đào tạo | Lộ trình 30/60/90 ngày, bài học có bài tập thật, thử với một người |
 | `dong-bo-du-lieu` | đồng bộ | Đối chiếu dữ liệu lệch trên nhiều nền tảng, sửa theo lô có duyệt, mở lại kiểm từng mục, báo cáo đếm từ sổ |
 | `hinh-va-icon` | bất kỳ | Bộ icon riêng, ảnh đặc biệt cùng một bối cảnh, ghép chữ vào ảnh; soát tương phản trên ảnh thật |
+| `day-quy-trinh` | bất kỳ | Dạy một quy trình lặp lại kèm mẫu từng trường hợp, thử, đóng gói sang Claude khác, làm hằng ngày |
+| `ve-bang-gemini` | bất kỳ | Khi gọi Gemini vẽ: Claude viết câu lệnh và soát, Gemini hoặc Google AI Studio vẽ, Claude ghép chữ và icon |
 | `nhan-tai-nguyen` | bất kỳ | Nhận ảnh/nguyên liệu từ công cụ khác, kiểm quyền dùng và độ phân giải, ghi sổ nguồn gốc; viết câu lệnh tạo ảnh |
 | `nghien-cuu-ux` | nghiên cứu | Kế hoạch, kịch bản, ẩn danh, tổng hợp insight, báo cáo |
 | `review-tai-lieu` | bất kỳ | Review phương án, báo cáo, spec, đề xuất |

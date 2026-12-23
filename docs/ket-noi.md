@@ -36,12 +36,34 @@ Dùng Gemini, Codex, Cursor: `docs/dung-voi-nhieu-agent.md`.
 | Sửa cùng một cột cho hàng trăm sản phẩm | file CSV của Shopify, thử 2–3 dòng trước |
 | Trang quản trị không có kết nối | trình duyệt |
 
+## Ổ chung (NAS): dùng hai thư mục
+Một cuộc trò chuyện trong tab Code của app Claude mở được nhiều thư mục.
+
+1. Để workspace này ở **ổ máy của bạn** và mở nó trước. Đừng đặt nó lên ổ chung.
+2. Ổ chung phải có **chữ ổ đĩa** (ví dụ `Z:`), đừng dùng đường dẫn kiểu `\\ten-may\thu-muc`. Chưa có thì mở File Explorer, chuột phải
+   **This PC → Map network drive**.
+3. Trong cuộc trò chuyện: **+ → Add folder**, chọn đúng thư mục dùng hằng ngày, đừng thêm cả ổ.
+4. Nói: "Ổ Z chỉ để đọc."
+
+| Thứ | Nằm ở đâu | Đồng nghiệp mở ổ chung có thấy không |
+|---|---|---|
+| Quy trình đã dạy, mẫu, gu, ghi chú | trong workspace, trên máy bạn | không |
+| Lịch sử trò chuyện | trong hồ sơ người dùng Windows của bạn | không |
+| Kết quả | `source_output/` trong workspace | chỉ khi bạn đồng ý chép lên |
+
+Ba điều cần biết:
+- "Chỉ đọc" ở đây là luật bằng chữ. Muốn chắc hơn thì xin người quản lý ổ chung cấp quyền **chỉ xem** cho tài khoản của bạn.
+- Người dùng chung tài khoản Windows, hoặc bộ phận quản lý máy và tài khoản Claude của công ty, vẫn có thể xem được.
+- Claude có thể hỏi quyền khi đọc ổ mạng. Tài liệu chưa nói rõ app chạy với ổ mạng tới đâu và workspace chưa thử, nên thử với một thư mục nhỏ
+  trước.
+
 ## An toàn
 - Luôn hỏi trước khi ghi lên Trello, Shopify. Đọc thì cứ làm.
 - Designer tự đăng nhập, tự nhập mã xác thực.
 - Giữ giá trị cũ trước khi sửa. Kết nối báo "xong" chưa đủ: đọc lại từng mục.
 
 ## Nguồn
+- Thêm thư mục trong app Claude: https://code.claude.com/docs/en/desktop ; ổ mạng: https://code.claude.com/docs/en/permissions
 - Trello: https://github.com/atlassian/trello-mcp-server
 - Shopify: https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude
 - Các công cụ AI Shopify hỗ trợ: https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools

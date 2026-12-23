@@ -13,13 +13,15 @@ skill, tên bước hay tên file.
 
 Đồng bộ dữ liệu trên Trello, Shopify và các trang quản trị có đường riêng: skill `dong-bo-du-lieu`.
 
-**Chuyển từ nhanh sang đầy đủ** khi: đem đi in, giao cho dev dựng, từ bốn màn trở lên, hoặc cần người ngoài team duyệt. Báo designer một
+**Chuyển từ nhanh sang đầy đủ** khi: đem đi in, giao cho dev dựng, vẽ mới từ bốn màn trở lên (sửa cùng một thứ trên nhiều khung vẫn là đường nhanh), hoặc cần người ngoài team duyệt. Báo designer một
 câu, chép nội dung `viec.md` sang bốn file mẫu, rồi đi tiếp từ bước phù hợp. Không làm lại từ đầu.
 
 ## Đường nhanh, bốn nhịp
-1. **Hiểu**: đọc câu của designer, gói dự án (nếu có) và `.ai/ket-noi.md`. Thiếu gì thì tự chọn mặc định và nói ra trong một dòng. Chỉ hỏi
+1. **Hiểu**: đọc câu của designer, gói dự án và `.ai/ket-noi.md` (chưa có thì bỏ qua). Mở file skill khớp với câu đó
+   trước khi làm, dù designer không gọi tên. Nói lại ý mình hiểu trong một dòng để designer kịp sửa; thiếu gì thì tự chọn mặc định và nói luôn ở đó. Chỉ hỏi
    khi đoán sai sẽ phải làm lại từ đầu; hỏi **một lần, tối đa ba câu**, câu nào cũng có sẵn đáp án đề xuất.
-2. **Ra hình**: làm bản đầu tiên ngay. Có chỗ thật sự có hai cách thì cho xem hai hướng bằng hình, đừng tả bằng chữ.
+2. **Ra hình**: làm bản đầu tiên ngay, **ngoài Figma** (`lam-nhanh` mục 5): lượt gọi Figma có hạn, để dành cho bản đã chọn. Câu quá ngắn để biết kiểu, hoặc chỗ thật sự có hai cách, thì cho xem hai hướng khác hẳn
+   nhau bằng hình, đừng tả bằng chữ.
 3. **Sửa**: theo lời designer. Mỗi lần sửa chỉ đụng phần được nhắc tới. Sau ba vòng chưa ưng thì dừng, hỏi lại điều gì đang sai.
 4. **Chốt**: tự soát theo danh sách ngắn của skill, đưa link, ghi `viec.md`. Designer nói "chốt" mới ghi là đã chốt.
 

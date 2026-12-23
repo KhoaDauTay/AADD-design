@@ -10,7 +10,7 @@
 `- Bước 8: bỏ qua, Owner, YYYY-MM-DD`.
 
 ## Link
-- Bản xem tạm (khi chưa vẽ được vào Figma):
+- Bản xem tạm (nháp ngoài Figma):
 - Trang AI:
 - Trang chính thức (sau khi Owner chuyển):
 - Prototype:

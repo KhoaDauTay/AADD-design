@@ -12,7 +12,7 @@ bản gốc** trong thư mục `.agents/`, và mỗi "cửa vào" chỉ trỏ v�
 
 ```
 .agents/rules/     ← BẢN GỐC của luật (6 file)
-.agents/skills/    ← BẢN GỐC của 28 skill
+.agents/skills/    ← BẢN GỐC của 30 skill
 AGENTS.md          ← cửa vào cho Codex, Cursor và các agent theo chuẩn AGENTS.md: bảo agent đọc 6 file luật
 GEMINI.md          ← cửa vào cho Gemini: nạp AGENTS.md và 6 file luật bằng dấu @
 CLAUDE.md          ← cửa vào cho Claude: nạp AGENTS.md và bộ nhớ
@@ -30,10 +30,9 @@ cần bấm đúp `cap-nhat-claude.bat` để chép lại.
 |---|---|---|---|
 | **Claude desktop app** (thêm thư mục vào chat) | `CLAUDE.md`, `.claude/rules/` | `.claude/skills/` | Dễ nhất cho designer: có giao diện, không cần terminal |
 | **Claude Code** | `CLAUDE.md`, `.claude/rules/` | `.claude/skills/` | Chạy trong terminal hoặc VS Code |
-| **Gemini CLI** | `GEMINI.md` (nạp file qua dấu @) | `.agents/skills/` | Chạy trong terminal. Bản cũ có thể phải bật tính năng skill trong cài đặt; gõ `/skills list` để kiểm |
+| **Gemini CLI** | `GEMINI.md` (nạp file qua dấu @) | `.agents/skills/` | Chạy trong terminal. Từ 18/6/2026 chỉ còn cho gói doanh nghiệp và khoá API, không còn cho Gmail cá nhân. Bản cũ có thể phải bật tính năng skill trong cài đặt; gõ `/skills list` để kiểm |
 | **Codex** (app, CLI, IDE) | `AGENTS.md` | `.agents/skills/` | `AGENTS.md` không tự nạp file khác, nên nó ra lệnh cho agent đọc 6 file luật ngay đầu phiên |
 | **Cursor** | `AGENTS.md` | `.agents/skills/` | Cursor cũng đọc `.claude/skills/`, nên mỗi skill có thể hiện hai lần — cùng nội dung, chọn cái nào cũng được |
-| **Google Antigravity** | chưa kiểm | chưa kiểm | Có thể dùng thư mục `.agent/` (không có chữ s); thử trước khi giao cho designer |
 | **App chat không mở được thư mục** (Gemini app, ChatGPT…) | — | — | Không đọc/ghi được workspace, nên không theo được quy trình; xem mục 5 |
 
 ## 3. Nên chọn công cụ nào cho designer
@@ -58,7 +57,6 @@ Workspace chỉ nói *dùng Figma để làm gì*; mỗi công cụ tự nối F
 | Gemini CLI | extension Figma cho Gemini CLI, hoặc thêm máy chủ MCP của Figma |
 | Codex | thêm máy chủ MCP của Figma theo hướng dẫn "Codex CLI and Figma" của Figma |
 | Cursor | gõ `/add-plugin figma` trong ô chat của agent |
-| Antigravity | Figma có trong Plugin Marketplace của Antigravity |
 | Gemini app | trong danh sách Connected Apps hiện có Canva, Adobe…; chưa thấy Figma |
 
 Tracker (Jira, Linear) và kho tài liệu (Confluence, Notion, Google Drive) cũng làm tương tự: mỗi công cụ một cách nối, nhưng tên gọi
@@ -86,7 +84,50 @@ team.
 - Thêm một agent mới: chỉ cần một "cửa vào" trỏ về `.agents/`; không chép luật.
 - Mỗi người một thư mục riêng. Đừng để hai người cùng sửa một việc trong `.ai/work/` ở hai bản sao khác nhau.
 
-## 7. Nguồn
+## 7. Gọi ai thì người đó vẽ
+
+| Bạn nói | Ai làm |
+|---|---|
+| "Claude vẽ bộ icon" | Claude vẽ hình vector, sửa được trong Figma |
+| "Gemini vẽ ấm trà trên thềm nắng" | Gemini hoặc AI Studio vẽ ảnh; Claude viết câu lệnh, soát, ghép chữ |
+| "Cả hai cùng vẽ, mình chọn" | cùng một đề, hai bản đặt cạnh nhau |
+| "Gemini vẽ nền, Claude ghép chữ" | chia phần rồi ghép lại |
+
+Mọi agent đọc chung một đề bài trong thư mục việc và để hình cùng một chỗ, tên file có ghi ai vẽ. Vì vậy bắt đầu bằng Claude rồi mở Gemini CLI làm tiếp cũng được.
+Gemini app và AI Studio không mở được thư mục, nên có sẵn đoạn hướng dẫn dán một lần: `docs/gemini-ve-anh.md`.
+
+Gemini vẽ bằng một trong hai cách:
+
+| | Dán tay | Tự động |
+|---|---|---|
+| Bạn làm | dán câu lệnh, thả ảnh vào chat | lập khoá một lần, đồng ý số ảnh và giá |
+| Tốn tiền | theo gói Gemini của bạn | có, khoảng 0,05 USD một ảnh cỡ 2K (giá xem ngày 24/12/2026) |
+| Đã thử | cách nhận ảnh vào workspace | phần gọi lệnh thử với máy chủ giả; **chưa vẽ ảnh thật** |
+
+- Ở Việt Nam, ảnh tải từ app Gemini có dấu mờ nhìn thấy được, trừ gói Ultra.
+- Bản không trả phí: Google có thể dùng nội dung bạn gửi để cải thiện sản phẩm. Đừng gửi ảnh khách hay sản phẩm chưa ra mắt.
+
+## 8. App Claude và Claude Code khác gì nhau
+
+Tab **Code** trong app chính là Claude Code có giao diện, nên workspace chạy như nhau. Khác nhiều là **Cowork** và **Chat**.
+
+| | App, tab Code | Claude Code trong terminal | App, Cowork | App, Chat |
+|---|---|---|---|---|
+| Tự đọc luật của thư mục (`CLAUDE.md`) | có | có | tài liệu không nói có; phải dặn đọc `AGENTS.md` | không |
+| Tự nạp skill trong thư mục | có | có | không, dùng skill bật trên tài khoản | không |
+| Thêm thư mục thứ hai | **+ → Add folder** | `--add-dir` | trong cài đặt dự án | không |
+| Kết nối (Figma…) | bấm nút | cài bằng lệnh; dùng chung phần khai trong file cấu hình | theo tài khoản | theo tài khoản |
+| Hợp với | **designer** | người quen gõ lệnh | việc giấy tờ | hỏi đáp nhanh |
+
+Tab Code và terminal dùng chung cài đặt và mở tiếp được phiên của nhau, nhưng là hai bản cài riêng: cập nhật bên này không cập nhật bên kia. Theo tài liệu đọc ngày
+24/12/2026; phần Cowork chưa tự thử.
+
+## 9. Nguồn
+
+- App và terminal: https://code.claude.com/docs/en/desktop ; luật: https://code.claude.com/docs/en/memory ; skill: https://code.claude.com/docs/en/skills ; Cowork: https://claude.com/docs/cowork/overview
+
+- Gemini vẽ ảnh: https://ai.google.dev/gemini-api/docs/image-generation ; giá: https://ai.google.dev/gemini-api/docs/pricing ; điều khoản: https://ai.google.dev/gemini-api/terms
+- App Gemini, ảnh và dấu mờ: https://support.google.com/gemini/answer/14286560
 
 - Gemini CLI — Agent Skills: https://geminicli.com/docs/cli/skills/ và https://geminicli.com/docs/cli/creating-skills/
 - Gemini CLI — GEMINI.md và nạp file bằng @: https://geminicli.com/docs/cli/gemini-md/

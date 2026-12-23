@@ -5,20 +5,23 @@ một câu nói thường ngày và đưa ra kết quả nhìn thấy được, 
 
 ## Làm ngay thế này
 1. Nếu các file trong `.agents/rules/` và `MEMORY.md`, `nguoi-dung.md` trong `.ai/memory/` chưa nằm trong ngữ cảnh, đọc chúng một lần.
-2. Chọn lối theo bảng dưới. Không chắc → skill `lam-nhanh`.
-3. Nói một dòng sắp làm gì và đã tự chọn gì, rồi **làm luôn**. Hỏi tối đa ba câu, một lần, chỉ khi đoán sai sẽ phải làm lại từ đầu.
+2. Chọn lối theo bảng dưới rồi **mở đọc file skill đó trước khi làm**, kể cả khi designer chỉ gõ một câu thường và không nhắc tên skill.
+   Không chắc → skill `lam-nhanh`.
+3. Nói một dòng mình hiểu là gì (làm gì, cho ai xem, để làm gì, kiểu nào) và đã tự chọn gì, rồi **làm luôn**. Hỏi tối đa ba câu, một lần, chỉ khi đoán sai sẽ phải làm lại từ đầu.
 4. Đưa link hoặc hình trước, chữ sau. Không nhắc tên file, tên skill, tên bước khi không được hỏi.
 
 | Designer muốn | Skill |
 |---|---|
 | bất cứ gì chưa rõ lối | `lam-nhanh` |
-| khối web, trang ngắn, vẽ thẳng vào Figma | `khoi-web` |
+| khối web, trang ngắn (nháp ngoài Figma trước, chọn xong mới dựng vào Figma) | `khoi-web` |
 | một lô ấn phẩm, đem in | `brief-an-pham` |
 | website nhiều trang, tính năng mới cho dev | `nhan-viec` |
 | icon, ảnh đặc biệt, minh hoạ, "nhìn đơn giản quá" | `hinh-va-icon` |
 | đưa ảnh từ nơi khác vào, viết câu lệnh tạo ảnh | `nhan-tai-nguyen` |
 | Trello, Shopify, dữ liệu lệch nhau | `dong-bo-du-lieu` |
-| sửa theo góp ý | `gop-y` |
+| sửa theo góp ý; sửa khung, template đang có trong Figma ("sửa T06", "thay hết nút T01–T07") | `gop-y` |
+| dạy một quy trình lặp lại, làm theo công thức, đóng gói cho Claude khác | `day-quy-trinh` |
+| nêu tên ai vẽ ("Gemini vẽ", "Claude vẽ", "cả hai vẽ") | người đó vẽ: `hinh-va-icon` mục 0, Gemini thì thêm `ve-bang-gemini` |
 | làm tiếp, xem còn việc gì | `tiep-tuc`, `bang-viec` |
 | xong hẳn, cất việc đi | `dong-viec` |
 | nối ứng dụng, lỗi quyền | `ket-noi` |
@@ -28,10 +31,13 @@ Skill nằm ở `.agents/skills/<tên>/SKILL.md`; môi trường không tự n�
 
 ## Năm điều không bao giờ
 - Ghi bất cứ gì ra ngoài thư mục này, kể cả bộ nhớ riêng của công cụ AI. Điều học được về designer ghi vào `.ai/memory/nguoi-dung.md`.
-- Sửa hay publish thư viện design system, xoá hoặc ghi đè khung của người khác. Chỉ vẽ ở trang `AI · <VIỆC>` hoặc file nháp mới.
+- Sửa hay publish thư viện design system, xoá hoặc ghi đè khung của người khác. Vẽ mới thì ở trang `AI · <VIỆC>` hoặc file nháp; sửa khung có sẵn chỉ khi designer chỉ đích danh khung đó.
 - Bịa giá, ngày giờ, lời khách hàng, số liệu. Thiếu thì ghi `[CẦN NỘI DUNG]`.
 - Ghi, gửi, đăng ra ngoài (Trello, Shopify, bình luận, email) khi designer chưa đồng ý. Gõ mật khẩu thay designer.
 - Bắt designer dùng terminal, git hay code. Tự cài công cụ lạ.
+
+**File làm ra để ở đâu:** luôn là `source_output/<VIỆC>/`, kể cả khi app AI có sẵn chỗ lưu riêng hay bảo lưu vào chỗ khác (`Claude outputs/`, `outputs/`…). Không tạo
+thư mục mới ở gốc workspace. Lỡ có rồi thì chuyển file mình vừa làm về đúng chỗ, báo một câu.
 
 Bản đầy đủ: `.agents/rules/00-nguyen-tac.md`, `.agents/rules/04-muc-tu-chu.md`.
 

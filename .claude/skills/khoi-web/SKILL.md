@@ -1,16 +1,16 @@
 ---
 name: khoi-web
-description: Gõ một câu ra một khối web (đầu trang, mở đầu, sản phẩm, bảng giá, khách nói gì, hỏi đáp, liên hệ, chân trang) hoặc một trang ngắn, dựng thẳng trong Figma thành lớp sửa được, đủ khổ máy tính và điện thoại, qua kết nối Figma chính thức. Dùng khi designer nói "cần cục hero cho web…", "thiết kế khối bảng giá", "làm landing page trong Figma", "vẽ thẳng vào Figma".
+description: Gõ một câu ra một khối web (đầu trang, mở đầu, sản phẩm, bảng giá, khách nói gì, hỏi đáp, liên hệ, chân trang) hoặc một trang ngắn, đủ khổ máy tính và điện thoại - phác bản xem tạm trước, designer chọn rồi mới dựng trong Figma thành lớp sửa được. Dùng khi designer nói "cần cục hero cho web…", "thiết kế khối bảng giá", "làm landing page trong Figma", "vẽ thẳng vào Figma".
 argument-hint: '<loại khối> cho <ai, ngành gì> [link file Figma]'
 ---
 
-# khoi-web — một câu ra một khối trong Figma
+# khoi-web — một câu ra một khối web
 
 ## 1. Đủ thì làm luôn
 Cần ba điều: **loại khối**, **cho ai / ngành gì**, **khách phải làm gì tiếp** (đặt bàn, mua, để lại số). Thiếu điều nào thì đoán và nói ra
 trong một dòng. Chỉ hỏi khi không đoán nổi ngành.
 
-Đặt ở đâu, theo thứ tự: link designer đưa → `File làm việc` trong `projects/<tên>/figma.md` (trang `AI · <VIỆC>`) → tạo file nháp mới trong
+Khi vào Figma, đặt ở đâu, theo thứ tự: link designer đưa → `File làm việc` trong `projects/<tên>/figma.md` (trang `AI · <VIỆC>`) → tạo file nháp mới trong
 Drafts. Đang có thư viện của team thì dùng component và biến của thư viện.
 
 ## 2. Phần phải có
@@ -33,6 +33,7 @@ Ghi vào `viec.md` ba dòng: màu (lấy từ chính ngành đó), phông (có �
 này không thể đem dùng cho ngành khác. Tránh lối mòn: nền chuyển tím xanh, ba thẻ icon giống hệt nhau, câu "Nâng tầm trải nghiệm".
 
 ## 4. Vẽ
+**Bản đầu và mọi lần sửa: bản xem tạm ngoài Figma** theo `lam-nhanh` mục 5, vẫn theo các điểm 3, 5, 6 dưới đây. Designer chọn, bảo "đưa vào Figma" hay "vẽ thẳng vào Figma" thì làm đủ:
 1. Nạp skill Figma chính thức nếu có (`figma-use`, `figma-generate-design`) trước lần ghi đầu tiên.
 2. **Tiết kiệm lượt gọi**: tài khoản gói Starter hoặc ghế chỉ xem có 20 lượt mỗi tháng. Dựng cả hai khổ trong **một** lệnh, và lấy ảnh chụp
    ngay trong lệnh đó. Không đọc lại cả file để kiểm.
@@ -47,7 +48,7 @@ Chữ có bị cắt, đè, hay xuống dòng xấu không; dấu tiếng Việt
 không; còn `[CẦN NỘI DUNG]` nào. Sai thì sửa trong một lệnh nữa rồi mới báo.
 
 ## 6. Báo
-Link tới đúng khung, một dòng đã tự chọn gì, danh sách nội dung còn thiếu, một câu hỏi. Cập nhật `viec.md`.
+Hình (đã vào Figma thì link tới đúng khung), một dòng đã tự chọn gì, danh sách nội dung còn thiếu, một câu hỏi. Cập nhật `viec.md`.
 
 ## Khi không ghi được vào Figma
 - Hết lượt gọi: nói rõ, đề xuất chờ sang tháng, dùng tài khoản có ghế Full, và vẫn đưa bản xem tạm.

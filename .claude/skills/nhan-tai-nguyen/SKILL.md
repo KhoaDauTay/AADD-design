@@ -14,6 +14,7 @@ Mỗi công cụ giỏi một việc: Gemini hay ChatGPT tạo ảnh, Canva có 
   ở đây.
 - **Đã nhận**: `source_input/tai-nguyen/<VIỆC>/` — file đã kiểm, đã đổi tên.
 - **Sổ nguồn gốc**: `source_input/tai-nguyen/so-nguon-goc.csv` — mỗi file một dòng. Không có dòng trong sổ thì không được dùng.
+  Ảnh designer tự thêm vào file Figma rồi bảo dùng: dùng luôn, ghi một dòng, nhắc một câu kiểm giấy phép trước khi đăng hay in.
 
 ## A. Nhận một file
 1. Tìm file trong hộp nhận (hoặc đường dẫn Owner đưa, hoặc qua connector: Google Drive, Dropbox, Canva… nếu môi trường có).
@@ -26,7 +27,7 @@ Mỗi công cụ giỏi một việc: Gemini hay ChatGPT tạo ảnh, Canva có 
      tải từ chat thường nhỏ hơn mức cần cho khổ lớn — báo ngay, đề xuất: tạo lại ở độ phân giải cao hơn, phóng to bằng công cụ chuyên
      dụng (Owner duyệt), hay đổi bố cục để ảnh nhỏ hơn.
    - **Thương hiệu**: ảnh AI hay mẫu Canva có chèn logo, chữ, hình nhận diện của bên khác → không dùng.
-4. Đổi tên: `<VIỆC>_<loai>_<mo-ta-ngan>_<nguon>_v<số>.<đuôi>` (không dấu, không khoảng trắng), chuyển sang `source_input/tai-nguyen/<VIỆC>/`
+4. Đổi tên (hình đã có đuôi người vẽ như `nen_gemini_v1.png` thì giữ nguyên): `<VIỆC>_<loai>_<mo-ta-ngan>_<nguon>_v<số>.<đuôi>` (không dấu, không khoảng trắng), chuyển sang `source_input/tai-nguyen/<VIỆC>/`
    (chép, không xoá bản trong hộp nhận; báo Owner có thể dọn hộp nhận).
 5. Ghi một dòng vào `so-nguon-goc.csv`. Sổ chưa có (bản sao mới của workspace) → tạo với dòng tiêu đề:
    `ten_file,viec,loai,nguon,cau_lenh_hoac_nguoi_gui,quyen_dung,anh_ai,co_nguoi_that,kich_thuoc_px,kho_in_toi_da_mm_300dpi,trang_thai,dung_o,ngay_nhan,ghi_chu`.
@@ -38,13 +39,13 @@ Mỗi công cụ giỏi một việc: Gemini hay ChatGPT tạo ảnh, Canva có 
 - Ảnh trong thiết kế phải truy được về một dòng trong sổ; review sẽ kiểm điều này.
 
 ## C. Viết câu lệnh tạo ảnh để chạy ở nơi khác
-Tạo thẳng trong Figma, hoặc cần cả bộ ảnh và icon ăn khớp nhau: dùng `hinh-va-icon`.
+Tạo thẳng trong Figma, hoặc cần cả bộ ảnh và icon ăn khớp nhau: dùng `hinh-va-icon`. Vẽ bằng Gemini hay AI Studio: dùng `ve-bang-gemini` (ở đó chỉ viết một câu lệnh).
 
 Khi Owner muốn tạo ảnh bằng Gemini, ChatGPT, Firefly, Midjourney hay tính năng tạo ảnh của Figma:
 1. Viết câu lệnh bám key visual đã duyệt và `thuong-hieu.md`: chủ thể, bố cục, góc máy, ánh sáng, bảng màu (tên màu, không chỉ mã HEX),
    phong cách; **tỉ lệ khung và độ phân giải cần** theo khổ in; phần để trống cho chữ; điều cấm (không chữ, không logo, không người thật
    nhận ra được, không bắt chước phong cách của một nghệ sĩ hay thương hiệu cụ thể).
-2. Viết 2–3 biến thể câu lệnh khác nhau ở một yếu tố (góc máy, ánh sáng) để Owner chọn.
+2. (Không áp dụng cho Gemini, AI Studio.) Viết 2–3 biến thể câu lệnh khác nhau ở một yếu tố (góc máy, ánh sáng) để Owner chọn.
 3. Lưu vào `source_output/<VIỆC>/cau-lenh-tao-anh.md`, mỗi câu lệnh một mã (`P1`, `P2`…). Trong lời đáp
    đưa luôn câu lệnh để chép. Owner chạy ở công cụ ngoài rồi **thả ảnh vào chat** kèm mã câu lệnh (nhiều file thì bỏ vào hộp nhận); quay lại phần A.
    Kèm một câu nhắc: đây là ảnh AI, ghi rõ khi dùng, xem điều khoản dùng thương mại của công cụ đó, và đừng thay ảnh sản phẩm thật trên trang bán.
